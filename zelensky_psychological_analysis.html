@@ -1,0 +1,1255 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Психологічний аналіз: Володимир Зеленський</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,500&family=Inter:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-primary: #09090b;
+            --bg-secondary: #0f0f12;
+            --bg-tertiary: #161619;
+            --bg-card: #121215;
+            --text-primary: #fafafa;
+            --text-secondary: #b4b4b4;
+            --text-muted: #737373;
+            --accent-primary: #dc2626;
+            --accent-secondary: #991b1b;
+            --accent-gold: #fbbf24;
+            --accent-warm: #fcd34d;
+            --border-subtle: rgba(220, 38, 38, 0.12);
+            --border-accent: rgba(220, 38, 38, 0.35);
+            --gradient-accent: linear-gradient(135deg, #dc2626 0%, #fbbf24 100%);
+            --gradient-dark: linear-gradient(180deg, #09090b 0%, #121215 100%);
+            --shadow-glow: 0 0 80px rgba(220, 38, 38, 0.1);
+            --shadow-card: 0 8px 32px rgba(0, 0, 0, 0.4);
+            --font-display: 'Source Serif 4', Georgia, serif;
+            --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            --font-mono: 'IBM Plex Mono', monospace;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 18px;
+        }
+
+        body {
+            font-family: var(--font-body);
+            font-size: 1rem;
+            line-height: 1.8;
+            color: var(--text-primary);
+            background: var(--bg-primary);
+            overflow-x: hidden;
+            font-weight: 400;
+            letter-spacing: 0.01em;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        /* Subtle noise texture */
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 400 400' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+            opacity: 0.025;
+            pointer-events: none;
+            z-index: 1000;
+        }
+
+        /* Navigation */
+        .nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            padding: 1.25rem 2.5rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 100;
+            background: linear-gradient(180deg, rgba(9, 9, 11, 0.97) 0%, transparent 100%);
+            backdrop-filter: blur(12px);
+            transition: all 0.4s ease;
+        }
+
+        .nav.scrolled {
+            background: rgba(9, 9, 11, 0.98);
+            padding: 0.9rem 2.5rem;
+            border-bottom: 1px solid var(--border-subtle);
+        }
+
+        .nav-logo {
+            font-family: var(--font-mono);
+            font-size: 0.75rem;
+            font-weight: 500;
+            letter-spacing: 0.25em;
+            text-transform: uppercase;
+            color: var(--accent-primary);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            font-family: var(--font-body);
+            font-size: 0.8rem;
+            font-weight: 500;
+            letter-spacing: 0.05em;
+            color: var(--text-muted);
+            text-decoration: none;
+            transition: color 0.3s ease;
+            position: relative;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -6px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--accent-primary);
+            transition: width 0.3s ease;
+        }
+
+        .nav-links a:hover {
+            color: var(--text-primary);
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 6rem 2rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 40%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 900px;
+            height: 900px;
+            background: radial-gradient(circle, rgba(220, 38, 38, 0.06) 0%, transparent 65%);
+            pointer-events: none;
+        }
+
+        .hero-label {
+            font-family: var(--font-mono);
+            font-size: 0.7rem;
+            font-weight: 500;
+            letter-spacing: 0.35em;
+            text-transform: uppercase;
+            color: var(--accent-primary);
+            margin-bottom: 2rem;
+            opacity: 0;
+            transform: translateY(20px);
+            animation: fadeInUp 0.8s ease forwards;
+            animation-delay: 0.2s;
+        }
+
+        .hero-title {
+            font-family: var(--font-display);
+            font-size: clamp(2.8rem, 8vw, 6rem);
+            font-weight: 600;
+            letter-spacing: -0.02em;
+            line-height: 1.1;
+            margin-bottom: 1.5rem;
+            opacity: 0;
+            transform: translateY(30px);
+            animation: fadeInUp 1s ease forwards;
+            animation-delay: 0.4s;
+        }
+
+        .hero-title .name {
+            display: block;
+            background: var(--gradient-accent);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .hero-subtitle {
+            font-family: var(--font-display);
+            font-size: 1.25rem;
+            font-weight: 400;
+            font-style: italic;
+            color: var(--text-secondary);
+            max-width: 600px;
+            margin-bottom: 3rem;
+            opacity: 0;
+            transform: translateY(20px);
+            animation: fadeInUp 0.8s ease forwards;
+            animation-delay: 0.7s;
+        }
+
+        .hero-line {
+            width: 1px;
+            height: 80px;
+            background: linear-gradient(180deg, var(--accent-primary) 0%, transparent 100%);
+            opacity: 0;
+            animation: fadeIn 1s ease forwards;
+            animation-delay: 1s;
+        }
+
+        .scroll-hint {
+            position: absolute;
+            bottom: 2.5rem;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 0.6rem;
+            opacity: 0;
+            animation: fadeIn 1s ease forwards;
+            animation-delay: 1.3s;
+        }
+
+        .scroll-hint span {
+            font-family: var(--font-mono);
+            font-size: 0.65rem;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: var(--text-muted);
+        }
+
+        .scroll-hint::after {
+            content: '';
+            width: 1px;
+            height: 35px;
+            background: var(--accent-primary);
+            animation: scrollPulse 2s ease-in-out infinite;
+        }
+
+        @keyframes scrollPulse {
+            0%, 100% { transform: scaleY(0); transform-origin: top; opacity: 0.5; }
+            50% { transform: scaleY(1); transform-origin: top; opacity: 1; }
+        }
+
+        /* Main Content */
+        .content {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        /* Section Styles */
+        .section {
+            padding: 6rem 0;
+            opacity: 0;
+            transform: translateY(40px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+
+        .section.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .section-header {
+            margin-bottom: 3rem;
+        }
+
+        .section-number {
+            font-family: var(--font-mono);
+            font-size: 0.7rem;
+            font-weight: 500;
+            letter-spacing: 0.25em;
+            color: var(--accent-primary);
+            margin-bottom: 0.8rem;
+            display: block;
+        }
+
+        .section-title {
+            font-family: var(--font-display);
+            font-size: clamp(1.75rem, 4vw, 2.5rem);
+            font-weight: 600;
+            letter-spacing: -0.01em;
+            line-height: 1.25;
+            margin-bottom: 1.25rem;
+        }
+
+        .section-line {
+            width: 50px;
+            height: 2px;
+            background: var(--gradient-accent);
+        }
+
+        /* Typography */
+        h3 {
+            font-family: var(--font-display);
+            font-size: 1.4rem;
+            font-weight: 600;
+            margin: 2.5rem 0 1.25rem;
+            color: var(--text-primary);
+            letter-spacing: -0.01em;
+        }
+
+        h4 {
+            font-family: var(--font-display);
+            font-size: 1.15rem;
+            font-weight: 500;
+            margin: 2rem 0 1rem;
+            color: var(--accent-gold);
+        }
+
+        p {
+            margin-bottom: 1.4rem;
+            color: var(--text-secondary);
+            font-size: 1rem;
+            line-height: 1.85;
+        }
+
+        strong {
+            color: var(--text-primary);
+            font-weight: 600;
+        }
+
+        em {
+            font-style: italic;
+            color: var(--text-secondary);
+        }
+
+        /* Featured Box */
+        .featured-box {
+            background: var(--bg-card);
+            border-left: 3px solid var(--accent-primary);
+            padding: 2rem 2rem;
+            margin: 2rem 0;
+            position: relative;
+        }
+
+        .featured-box::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, rgba(220, 38, 38, 0.04) 0%, transparent 100%);
+            pointer-events: none;
+        }
+
+        .featured-box p {
+            font-family: var(--font-display);
+            font-size: 1.15rem;
+            line-height: 1.7;
+            margin: 0;
+            color: var(--text-primary);
+        }
+
+        /* Quote */
+        blockquote {
+            position: relative;
+            padding: 1.25rem 0 1.25rem 1.75rem;
+            margin: 1.75rem 0;
+            border-left: 2px solid var(--accent-gold);
+        }
+
+        blockquote p {
+            font-family: var(--font-display);
+            font-style: italic;
+            color: var(--accent-warm);
+            margin: 0;
+            font-size: 1.05rem;
+        }
+
+        /* Lists */
+        ul {
+            list-style: none;
+            margin: 1.25rem 0;
+        }
+
+        ul li {
+            position: relative;
+            padding-left: 1.4rem;
+            margin-bottom: 0.7rem;
+            color: var(--text-secondary);
+            line-height: 1.75;
+        }
+
+        ul li::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0.75em;
+            width: 6px;
+            height: 2px;
+            background: var(--accent-primary);
+        }
+
+        /* Cards */
+        .card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-subtle);
+            padding: 2rem;
+            margin: 1.75rem 0;
+            transition: border-color 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .card:hover {
+            border-color: var(--border-accent);
+            box-shadow: var(--shadow-glow);
+        }
+
+        .card-title {
+            font-family: var(--font-display);
+            font-size: 1.2rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            color: var(--text-primary);
+        }
+
+        /* Core Profile Card */
+        .core-card {
+            background: var(--bg-secondary);
+            border: 1px solid var(--border-subtle);
+            padding: 2.5rem;
+            margin: 2rem 0;
+        }
+
+        .core-card h4 {
+            font-family: var(--font-display);
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: var(--accent-gold);
+            margin: 0 0 1.5rem 0;
+        }
+
+        .core-item {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 1rem;
+            padding-bottom: 1rem;
+            border-bottom: 1px solid var(--border-subtle);
+        }
+
+        .core-item:last-child {
+            margin-bottom: 0;
+            padding-bottom: 0;
+            border-bottom: none;
+        }
+
+        .core-bullet {
+            width: 8px;
+            height: 8px;
+            background: var(--accent-primary);
+            border-radius: 50%;
+            flex-shrink: 0;
+            margin-top: 0.5rem;
+        }
+
+        .core-text {
+            color: var(--text-secondary);
+            line-height: 1.7;
+        }
+
+        .core-text strong {
+            color: var(--text-primary);
+        }
+
+        /* Phase Cards */
+        .phase-card {
+            background: var(--bg-tertiary);
+            border: 1px solid var(--border-subtle);
+            padding: 2rem;
+            margin: 1.5rem 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .phase-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 4px;
+            height: 100%;
+            background: var(--gradient-accent);
+        }
+
+        .phase-title {
+            font-family: var(--font-display);
+            font-size: 1.15rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            color: var(--text-primary);
+        }
+
+        /* Pattern Cards */
+        .pattern-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-subtle);
+            padding: 2rem;
+            margin: 1.5rem 0;
+        }
+
+        .pattern-number {
+            font-family: var(--font-mono);
+            font-size: 0.7rem;
+            font-weight: 500;
+            letter-spacing: 0.15em;
+            color: var(--accent-primary);
+            margin-bottom: 0.75rem;
+        }
+
+        .pattern-title {
+            font-family: var(--font-display);
+            font-size: 1.2rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            color: var(--text-primary);
+        }
+
+        .pattern-example {
+            background: var(--bg-secondary);
+            padding: 1.25rem;
+            margin: 1rem 0;
+            border-left: 2px solid var(--accent-gold);
+        }
+
+        .pattern-example-label {
+            font-family: var(--font-mono);
+            font-size: 0.65rem;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            color: var(--text-muted);
+            margin-bottom: 0.5rem;
+        }
+
+        .pattern-example p {
+            margin: 0;
+            font-style: italic;
+            color: var(--accent-warm);
+        }
+
+        /* Strengths & Weaknesses Grid */
+        .traits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.25rem;
+            margin: 2rem 0;
+        }
+
+        .trait-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-subtle);
+            padding: 1.75rem;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+
+        .trait-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 3px;
+            background: var(--gradient-accent);
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: transform 0.4s ease;
+        }
+
+        .trait-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .trait-card:hover {
+            border-color: var(--border-accent);
+            transform: translateY(-3px);
+        }
+
+        .trait-number {
+            font-family: var(--font-display);
+            font-size: 1.75rem;
+            font-weight: 600;
+            color: var(--accent-primary);
+            opacity: 0.5;
+            margin-bottom: 0.5rem;
+        }
+
+        .trait-title {
+            font-family: var(--font-display);
+            font-size: 1.05rem;
+            font-weight: 600;
+            margin-bottom: 0.75rem;
+            color: var(--text-primary);
+        }
+
+        .trait-text {
+            font-size: 0.95rem;
+            color: var(--text-secondary);
+            margin: 0;
+            line-height: 1.7;
+        }
+
+        /* Recommendations */
+        .rec-card {
+            background: var(--bg-secondary);
+            border: 1px solid var(--border-subtle);
+            padding: 2rem;
+            margin: 1.5rem 0;
+        }
+
+        .rec-number {
+            font-family: var(--font-mono);
+            font-size: 0.7rem;
+            letter-spacing: 0.15em;
+            color: var(--accent-gold);
+            margin-bottom: 0.75rem;
+        }
+
+        .rec-title {
+            font-family: var(--font-display);
+            font-size: 1.15rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            color: var(--text-primary);
+        }
+
+        /* Team Grid */
+        .team-section {
+            margin: 2rem 0;
+        }
+
+        .team-title {
+            font-family: var(--font-display);
+            font-size: 1.25rem;
+            font-weight: 600;
+            margin-bottom: 1.5rem;
+            color: var(--text-primary);
+        }
+
+        .team-item {
+            background: var(--bg-card);
+            border: 1px solid var(--border-subtle);
+            padding: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .team-item-title {
+            font-family: var(--font-body);
+            font-size: 1rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            color: var(--accent-gold);
+        }
+
+        .team-item-text {
+            font-size: 0.95rem;
+            color: var(--text-secondary);
+            margin: 0;
+            line-height: 1.7;
+        }
+
+        /* Danger Items (who NOT to have) */
+        .danger-item {
+            background: var(--bg-card);
+            border: 1px solid rgba(220, 38, 38, 0.2);
+            padding: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .danger-item-title {
+            font-family: var(--font-body);
+            font-size: 1rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            color: var(--accent-primary);
+        }
+
+        /* Prognosis */
+        .prognosis-box {
+            background: var(--bg-secondary);
+            border: 1px solid var(--border-accent);
+            padding: 2.5rem;
+            margin: 2rem 0;
+        }
+
+        .prognosis-title {
+            font-family: var(--font-display);
+            font-size: 1.1rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            color: var(--accent-primary);
+        }
+
+        .prognosis-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+            margin: 1rem 0;
+        }
+
+        .prognosis-bullet {
+            font-family: var(--font-mono);
+            font-size: 0.8rem;
+            color: var(--accent-gold);
+            flex-shrink: 0;
+        }
+
+        /* Footer */
+        .footer {
+            text-align: center;
+            padding: 5rem 2rem;
+            border-top: 1px solid var(--border-subtle);
+            margin-top: 3rem;
+        }
+
+        .footer-line {
+            width: 40px;
+            height: 2px;
+            background: var(--accent-primary);
+            margin: 0 auto 2rem;
+        }
+
+        .footer-text {
+            font-family: var(--font-body);
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            line-height: 2;
+            font-style: italic;
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            html {
+                font-size: 16px;
+            }
+
+            .nav {
+                padding: 1rem 1.25rem;
+            }
+
+            .nav-links {
+                display: none;
+            }
+
+            .hero {
+                padding: 4rem 1.5rem;
+            }
+
+            .content {
+                padding: 0 1.25rem;
+            }
+
+            .section {
+                padding: 3.5rem 0;
+            }
+
+            .card, .phase-card, .pattern-card, .rec-card, .core-card {
+                padding: 1.5rem;
+            }
+
+            .traits-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Horizontal rule styling */
+        hr {
+            border: none;
+            height: 1px;
+            background: var(--border-subtle);
+            margin: 3rem 0;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="nav-logo">Психоаналіз</div>
+        <ul class="nav-links">
+            <li><a href="#portrait">Портрет</a></li>
+            <li><a href="#transformation">Трансформація</a></li>
+            <li><a href="#patterns">Патерни</a></li>
+            <li><a href="#strengths">Сильні сторони</a></li>
+            <li><a href="#weaknesses">Слабкі сторони</a></li>
+            <li><a href="#recommendations">Рекомендації</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero -->
+    <header class="hero">
+        <span class="hero-label">Психологічний аналіз особистості</span>
+        <h1 class="hero-title">
+            <span class="name">Володимир Зеленський</span>
+        </h1>
+        <p class="hero-subtitle">Анатомія нарцисичного досягача: від коміка до воєнного лідера</p>
+        <div class="hero-line"></div>
+        <div class="scroll-hint">
+            <span>Scroll</span>
+        </div>
+    </header>
+
+    <!-- Content -->
+    <main class="content">
+        <!-- General Picture -->
+        <section id="portrait" class="section">
+            <div class="section-header">
+                <span class="section-number">01</span>
+                <h2 class="section-title">Загальна картина: анатомія нарцисичного досягача</h2>
+                <div class="section-line"></div>
+            </div>
+
+            <p>Володимир Зеленський представляє класичний приклад <strong>функціонального нарцисизму</strong> — особистісної структури, де грандіозне Я є не патологією, а адаптивним механізмом, який дозволяє досягати екстраординарних результатів у конкурентному середовищі.</p>
+
+            <div class="featured-box">
+                <p>Його профіль — це <strong>тричі підкреслений Досягач</strong>: Енеаграма-3, Інтегральне лідерство-4, Помаранчевий рівень Спіральної динаміки. Це людина, для якої <strong>успіх є не засобом, а самоціллю</strong>, а визнання — не нагородою, а киснем.</p>
+            </div>
+
+            <h3>Ядро особистості</h3>
+
+            <p>В основі лежить <strong>нарцисична організація характеру</strong> за Ненсі Маквільямс. Це не розлад особистості у клінічному сенсі, а спосіб психічної організації, де:</p>
+
+            <div class="core-card">
+                <div class="core-item">
+                    <div class="core-bullet"></div>
+                    <div class="core-text"><strong>Самооцінка регулюється зовнішнім визнанням.</strong> Без аплодисментів, рейтингів, перемог — внутрішня порожнеча.</div>
+                </div>
+                <div class="core-item">
+                    <div class="core-bullet"></div>
+                    <div class="core-text"><strong>Ідентичність побудована на досягненнях.</strong> "Я — той, хто перемагає" замість "Я — той, хто є".</div>
+                </div>
+                <div class="core-item">
+                    <div class="core-bullet"></div>
+                    <div class="core-text"><strong>Емпатія інструментальна.</strong> Розуміння інших використовується для впливу, а не для справжнього контакту.</div>
+                </div>
+            </div>
+
+            <p>Тип "рух проти людей" за Карен Хорні означає базову стратегію: <strong>світ — це арена, люди — або союзники, або перешкоди, або глядачі.</strong> Немає рівних партнерів, є ті, кого треба перемогти, використати або вразити.</p>
+        </section>
+
+        <!-- Transformation -->
+        <section id="transformation" class="section">
+            <div class="section-header">
+                <span class="section-number">02</span>
+                <h2 class="section-title">Трансформація під тиском: від коміка до воєнного лідера</h2>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="phase-card">
+                <h4 class="phase-title">До президентства: компенсований нарцисизм</h4>
+                <p>Сцена була ідеальним середовищем для нарцисичної особистості:</p>
+                <ul>
+                    <li>Постійне визнання та аплодисменти</li>
+                    <li>Контрольований образ (ти сам пишеш жарти про себе)</li>
+                    <li>Влада через шарм, а не через примус</li>
+                    <li>Можливість агресії в соціально прийнятній формі (сатира)</li>
+                </ul>
+                <p style="margin-bottom: 0;">Гумор слугував <strong>захисним механізмом</strong> та <strong>каналом агресії</strong> одночасно. Висміюючи політиків, він отримував нарцисичне задоволення від інтелектуальної переваги та любов публіки.</p>
+            </div>
+
+            <div class="phase-card">
+                <h4 class="phase-title">Президентство під час миру: перші тріщини</h4>
+                <p>Перехід від шоумена до політика оголив ключову проблему: <strong>низька сумлінність (Conscientiousness) при високих амбіціях.</strong></p>
+                <p>ENTJ-Підприємець за Адізесом — це візіонер, який генерує ідеї, але не любить рутину впровадження. Він хоче результат негайно. Бюрократія, компроміси, довгі переговори — все це фруструє холеричний темперамент.</p>
+                <p style="margin-bottom: 0;">Кумівство в кадровій політиці (30+ осіб з "Кварталу" на державних посадах) — не просто корупція, а <strong>нарцисична потреба в безумовній лояльності.</strong> Нарцис не довіряє компетентним, він довіряє відданим.</p>
+            </div>
+
+            <div class="phase-card">
+                <h4 class="phase-title">Війна: декомпенсація та адаптація</h4>
+                <p>Повномасштабне вторгнення створило <strong>ідеальний шторм для нарцисичної особистості:</strong></p>
+
+                <h4>Позитивна сторона:</h4>
+                <ul>
+                    <li>Масштаб виклику відповідає грандіозності Я</li>
+                    <li>Чітка роль героя-рятівника</li>
+                    <li>Світове визнання, обкладинки журналів, премії</li>
+                    <li>Можливість домінування без необхідності компромісів</li>
+                </ul>
+
+                <h4>Негативна сторона:</h4>
+                <ul>
+                    <li>Неможливість контролювати результат</li>
+                    <li>Постійна загроза фізичному існуванню</li>
+                    <li>Необхідність залежати від інших (союзників)</li>
+                    <li>Критика, яку не можна "виключити"</li>
+                </ul>
+
+                <p style="margin-bottom: 0;">Результат — <strong>зміна публічної персони.</strong> Усмішка зникла не через зрілість, а через <strong>виснаження захисних механізмів.</strong> Гумор більше не працює як щит. Залишилася голова агресія, нетерпимість до критики, параноїдна пильність.</p>
+            </div>
+        </section>
+
+        <!-- Patterns -->
+        <section id="patterns" class="section">
+            <div class="section-header">
+                <span class="section-number">03</span>
+                <h2 class="section-title">Конкретні прояви нарцисичних патернів</h2>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="pattern-card">
+                <div class="pattern-number">ПАТЕРН 01</div>
+                <h4 class="pattern-title">Грандіозність та знецінення</h4>
+                <div class="pattern-example">
+                    <div class="pattern-example-label">Приклад</div>
+                    <p>"Я ж не лох якийсь" — під час розмови з ветеранами в Золотому (2019)</p>
+                </div>
+                <p style="margin-bottom: 0;">Це не просто невдалий вираз. Це <strong>нарцисична реакція на виклик авторитету.</strong> Коли хтось не визнає його статус автоматично, нарцис не може вести діалог на рівних — він або вивищується, або знецінює співрозмовника.</p>
+            </div>
+
+            <div class="pattern-card">
+                <div class="pattern-number">ПАТЕРН 02</div>
+                <h4 class="pattern-title">Розщеплення (splitting)</h4>
+                <p>Світ поділений на "своїх" і "ворогів" без нюансів:</p>
+                <ul>
+                    <li>Критики автоматично стають "агентами Кремля"</li>
+                    <li>Союзники, які не дають достатньо зброї — "боягузи"</li>
+                    <li>Внутрішня опозиція — "зрадники"</li>
+                </ul>
+                <p style="margin-bottom: 0;">Це примітивний захисний механізм, характерний для нарцисичної організації. Неможливість утримувати амбівалентність: людина або ідеальна, або нікчемна.</p>
+            </div>
+
+            <div class="pattern-card">
+                <div class="pattern-number">ПАТЕРН 03</div>
+                <h4 class="pattern-title">Нетерпимість до критики</h4>
+                <p>Реакція на журналістські розслідування ("Схеми", Pandora Papers) демонструє класичний нарцисичний патерн: <strong>атака на джерело замість відповіді по суті.</strong></p>
+                <p style="margin-bottom: 0;">Для здорового Его критика — інформація. Для нарцисичного — нарцисична травма, яка вимагає негайного знищення джерела болю.</p>
+            </div>
+
+            <div class="pattern-card">
+                <div class="pattern-number">ПАТЕРН 04</div>
+                <h4 class="pattern-title">Інструменталізація стосунків</h4>
+                <p>Люди в оточенні Зеленського виконують функції, а не є партнерами:</p>
+                <ul>
+                    <li>Єрмак — "вирішувач", подовжена рука</li>
+                    <li>Арестович — "голос", потім "зрадник"</li>
+                    <li>Залужний — "герой", потім "конкурент"</li>
+                </ul>
+                <p style="margin-bottom: 0;">Коли людина перестає виконувати нарцисичну функцію (дзеркалити велич, вирішувати проблеми, не затьмарювати), вона стає зайвою або ворожою.</p>
+            </div>
+
+            <div class="pattern-card">
+                <div class="pattern-number">ПАТЕРН 05</div>
+                <h4 class="pattern-title">Потреба в постійному визнанні</h4>
+                <p style="margin-bottom: 0;">Кількість міжнародних візитів, виступів, нагород — це не просто дипломатія. Це <strong>підживлення нарцисичного резервуару.</strong> Кожна обкладинка Time, кожна премія — доза, без якої внутрішня порожнеча загрожує поглинути.</p>
+            </div>
+        </section>
+
+        <!-- Strengths -->
+        <section id="strengths" class="section">
+            <div class="section-header">
+                <span class="section-number">04</span>
+                <h2 class="section-title">Сильні сторони</h2>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="traits-grid">
+                <div class="trait-card">
+                    <div class="trait-number">01</div>
+                    <h4 class="trait-title">Харизма та комунікативний талант</h4>
+                    <p class="trait-text">ENTJ з високою екстраверсією — природжений публічний оратор. Здатність захоплювати увагу, формулювати месиджі, створювати емоційний резонанс. У кризові моменти це критично важливо.</p>
+                </div>
+                <div class="trait-card">
+                    <div class="trait-number">02</div>
+                    <h4 class="trait-title">Сміливість та рішучість</h4>
+                    <p class="trait-text">D-профіль DISC і холеричний темперамент дають <strong>здатність діяти під тиском.</strong> Відмова евакуюватися 24 лютого 2022 — не позерство, а природна реакція домінантної особистості: відступати неможливо, це означає програти.</p>
+                </div>
+                <div class="trait-card">
+                    <div class="trait-number">03</div>
+                    <h4 class="trait-title">Адаптивність</h4>
+                    <p class="trait-text">Помаранчевий рівень Спіральної динаміки — прагматик, який швидко зчитує правила нової гри. Трансформація з коміка у воєнного лідера відбулася за дні. Звичайна людина зламалася б, нарцис — адаптувався.</p>
+                </div>
+                <div class="trait-card">
+                    <div class="trait-number">04</div>
+                    <h4 class="trait-title">Амбіційність як паливо</h4>
+                    <p class="trait-text">Грандіозні цілі, які здаються нереалістичними звичайним людям, для нарцисичного досягача — мінімальна планка. Це дає енергію, яка заражає оточення.</p>
+                </div>
+                <div class="trait-card">
+                    <div class="trait-number">05</div>
+                    <h4 class="trait-title">Стійкість до страху</h4>
+                    <p class="trait-text">Нарцисична грандіозність працює як захист від тривоги. "Зі мною не може статися погане" — ірраціональне переконання, але воно дозволяє функціонувати там, де інші паралізовані страхом.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Weaknesses -->
+        <section id="weaknesses" class="section">
+            <div class="section-header">
+                <span class="section-number">05</span>
+                <h2 class="section-title">Слабкі сторони</h2>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="traits-grid">
+                <div class="trait-card">
+                    <div class="trait-number">01</div>
+                    <h4 class="trait-title">Низька сумлінність</h4>
+                    <p class="trait-text">Нездатність до системної роботи, нехтування деталями, імпульсивність рішень. Стратегічне планування підміняється тактичним реагуванням. Державні інститути слабшають, бо лідер не вірить у процеси — тільки в особисті стосунки та ручне керування.</p>
+                </div>
+                <div class="trait-card">
+                    <div class="trait-number">02</div>
+                    <h4 class="trait-title">Низька доброзичливість (Agreeableness)</h4>
+                    <p class="trait-text">Нездатність до справжньої командної роботи. Оточення формується за принципом лояльності, а не компетентності. Таланти, які мають власну думку, витискаються або йдуть самі.</p>
+                </div>
+                <div class="trait-card">
+                    <div class="trait-number">03</div>
+                    <h4 class="trait-title">Параноїдна пильність</h4>
+                    <p class="trait-text">Зворотний бік нарцисизму — постійне очікування зради. Коли всі стосунки інструментальні, довіра неможлива. Це веде до ізоляції та хибних рішень на основі страху, а не аналізу.</p>
+                </div>
+                <div class="trait-card">
+                    <div class="trait-number">04</div>
+                    <h4 class="trait-title">Емоційне виснаження</h4>
+                    <p class="trait-text">Нарцисичний захист потребує постійної енергії. Без "підзарядки" (успіхів, визнання) настає декомпенсація: депресивні епізоди, спалахи гніву, втрата здатності до емпатії навіть інструментальної.</p>
+                </div>
+                <div class="trait-card">
+                    <div class="trait-number">05</div>
+                    <h4 class="trait-title">Неможливість визнати помилку</h4>
+                    <p class="trait-text">Для нарцисичної структури визнання помилки = визнання дефектності = нарцисичний колапс. Тому помилки заперечуються, перекладаються на інших, раціоналізуються. Це унеможливлює навчання та корекцію курсу.</p>
+                </div>
+                <div class="trait-card">
+                    <div class="trait-number">06</div>
+                    <h4 class="trait-title">Залежність від зовнішньої валідації</h4>
+                    <p class="trait-text">Коли рейтинги падають, західні союзники втомлюються, визнання зменшується — нарцис опиняється перед внутрішньою порожнечею. Реакція може бути непередбачуваною: від депресії до ескалації заради нових "перемог".</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Recommendations -->
+        <section id="recommendations" class="section">
+            <div class="section-header">
+                <span class="section-number">06</span>
+                <h2 class="section-title">Рекомендації щодо повернення психологічного здоров'я</h2>
+                <div class="section-line"></div>
+            </div>
+
+            <h3>Для самого Зеленського</h3>
+
+            <div class="rec-card">
+                <div class="rec-number">01</div>
+                <h4 class="rec-title">Визнати межі контролю</h4>
+                <p>Ключова терапевтична задача для нарцисичної особистості — інтеграція власної обмеженості без колапсу самооцінки.</p>
+                <p style="margin-bottom: 0;">Практично: делегування не як втрата контролю, а як стратегічний вибір. Оточити себе людьми, які компетентніші в конкретних сферах, і дозволити їм приймати рішення.</p>
+            </div>
+
+            <div class="rec-card">
+                <div class="rec-number">02</div>
+                <h4 class="rec-title">Відновити канали емоційної розрядки</h4>
+                <p style="margin-bottom: 0;">Гумор був здоровим захисним механізмом. Його зникнення — симптом виснаження. Потрібні альтернативні способи переробки агресії та тривоги: фізична активність, творчість, конфіденційний простір для "неідеального" себе.</p>
+            </div>
+
+            <div class="rec-card">
+                <div class="rec-number">03</div>
+                <h4 class="rec-title">Створити систему чесного зворотного зв'язку</h4>
+                <p style="margin-bottom: 0;">Нарцис оточує себе людьми, які не суперечать. Це комфортно, але смертельно небезпечно для прийняття рішень. Потрібен хоча б один радник, який має "ліцензію на правду" — право говорити неприємне без страху опали.</p>
+            </div>
+
+            <div class="rec-card">
+                <div class="rec-number">04</div>
+                <h4 class="rec-title">Обмежити споживання власного медіа-образу</h4>
+                <p style="margin-bottom: 0;">Постійний моніторинг рейтингів, коментарів, публікацій — це нарцисична компульсія, яка виснажує. Свідоме обмеження інформаційного потоку про себе зменшує тривогу та залежність від зовнішньої оцінки.</p>
+            </div>
+
+            <div class="rec-card">
+                <div class="rec-number">05</div>
+                <h4 class="rec-title">Професійна психологічна підтримка</h4>
+                <p style="margin-bottom: 0;">Не терапія у класичному сенсі (нарцис рідко визнає потребу), а стратегічний коучинг з елементами роботи з емоційною регуляцією. Хтось, хто допомагає рефлексувати рішення без загрози самооцінці.</p>
+            </div>
+        </section>
+
+        <!-- Team Recommendations -->
+        <section class="section">
+            <div class="section-header">
+                <span class="section-number">07</span>
+                <h2 class="section-title">Рекомендації щодо оточення</h2>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="team-section">
+                <h3 class="team-title">Хто має бути в команді</h3>
+
+                <div class="team-item">
+                    <h4 class="team-item-title">1. Сумлінні систематизатори (високий Conscientiousness)</h4>
+                    <p class="team-item-text">ISTJ, ESTJ за MBTI. Люди, які перетворюють імпульси лідера на виконувані плани, відстежують деталі, забезпечують інституційну пам'ять. Їхня функція — бути "противагою" низькій сумлінності лідера.</p>
+                </div>
+
+                <div class="team-item">
+                    <h4 class="team-item-title">2. Дипломати з високою Agreeableness</h4>
+                    <p class="team-item-text">Ті, хто згладжують конфлікти, які неминуче генерує D-домінантний лідер. Функція — підтримувати стосунки з союзниками, коли лідер їх псує імпульсивністю.</p>
+                </div>
+
+                <div class="team-item">
+                    <h4 class="team-item-title">3. Стратеги з довгостроковим мисленням</h4>
+                    <p class="team-item-text">Спіральна динаміка Жовтий/Бірюзовий рівень. Ті, хто бачить далі за наступний новинний цикл. Функція — нагадувати про наслідки рішень через 5-10 років, коли лідер зосереджений на сьогодні.</p>
+                </div>
+
+                <div class="team-item">
+                    <h4 class="team-item-title">4. Критично мислячі аналітики</h4>
+                    <p class="team-item-text">Високий Openness, науковий склад мислення. Ті, хто ставить під сумнів очевидне, перевіряє припущення. Функція — захист від бульбашки підтакувачів.</p>
+                </div>
+
+                <div class="team-item">
+                    <h4 class="team-item-title">5. Емоційно стабільні (низький Neuroticism)</h4>
+                    <p class="team-item-text">Ті, хто не реагує на емоційні спалахи лідера, витримує тиск без дзеркалення тривоги. Функція — заземлення, емоційний якір.</p>
+                </div>
+            </div>
+
+            <div class="team-section">
+                <h3 class="team-title">Хто НЕ має бути в команді</h3>
+
+                <div class="danger-item">
+                    <h4 class="danger-item-title">1. Інші нарциси</h4>
+                    <p class="team-item-text">Два нарциси не можуть співпрацювати — тільки конкурувати за визнання. Неминучий конфлікт і розкол.</p>
+                </div>
+
+                <div class="danger-item">
+                    <h4 class="danger-item-title">2. Безумовно лояльні без компетенцій</h4>
+                    <p class="team-item-text">Друзі з "Кварталу", родичі, ті, хто зобов'язаний особисто. Вони не скажуть правду і не забезпечать якість.</p>
+                </div>
+
+                <div class="danger-item">
+                    <h4 class="danger-item-title">3. Люди, які бояться конфлікту</h4>
+                    <p class="team-item-text">Високий Neuroticism + висока Agreeableness = той, хто завжди погоджується. Небезпечно для прийняття рішень.</p>
+                </div>
+
+                <div class="danger-item">
+                    <h4 class="danger-item-title">4. Ті, хто живиться хаосом</h4>
+                    <p class="team-item-text">Авантюристи, які радіють кризам, бо це їхнє середовище. Вони будуть створювати кризи, щоб залишатися потрібними.</p>
+                </div>
+
+                <div class="danger-item">
+                    <h4 class="danger-item-title">5. Маніпулятори, які використовують нарцисичні потреби</h4>
+                    <p class="team-item-text">Ті, хто навчився підгодовувати грандіозність лідера заради власних цілей. Найнебезпечніший тип — вони контролюють нарциса, граючи на його слабкостях.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Prognosis -->
+        <section class="section">
+            <div class="section-header">
+                <span class="section-number">08</span>
+                <h2 class="section-title">Прогноз</h2>
+                <div class="section-line"></div>
+            </div>
+
+            <p>Без усвідомленої роботи над собою та зміни оточення, ймовірний сценарій — <strong>прогресуюча ізоляція та декомпенсація.</strong></p>
+
+            <p>Війна не може тривати вічно як джерело нарцисичного задоволення. Коли "перемога" (в якому б форматі вона не відбулася) не відповідатиме грандіозним очікуванням, коли світ переключить увагу на наступну кризу, коли рейтинги впадуть ще нижче — внутрішня порожнеча стане нестерпною.</p>
+
+            <div class="prognosis-box">
+                <h4 class="prognosis-title">Варіанти реакції:</h4>
+                <div class="prognosis-item">
+                    <span class="prognosis-bullet">→</span>
+                    <p style="margin: 0;"><strong>Ескалація</strong> — створення нових криз для підтримки уваги</p>
+                </div>
+                <div class="prognosis-item">
+                    <span class="prognosis-bullet">→</span>
+                    <p style="margin: 0;"><strong>Авторитаризм</strong> — компенсація втрати любові посиленням контролю</p>
+                </div>
+                <div class="prognosis-item">
+                    <span class="prognosis-bullet">→</span>
+                    <p style="margin: 0;"><strong>Депресивний колапс</strong> — рідко публічний, частіше проявляється як апатія та імпульсивні рішення</p>
+                </div>
+            </div>
+
+            <p>Альтернатива можлива, але вимагає того, що найважче для нарцисичної структури: <strong>визнання власної вразливості та потреби в інших не як функціях, а як людях.</strong></p>
+        </section>
+
+        <!-- Conclusion -->
+        <section class="section">
+            <div class="section-header">
+                <span class="section-number">09</span>
+                <h2 class="section-title">Висновок</h2>
+                <div class="section-line"></div>
+            </div>
+
+            <p>Володимир Зеленський — не "хворий" і не "злий". Він — продукт певного способу психічної організації, який дозволив йому досягти неймовірних успіхів і який же створює системні проблеми на посаді, що вимагає якостей, протилежних його природним.</p>
+
+            <p>Нарцисичний досягач може бути ефективним кризовим лідером — харизматичним, сміливим, невтомним. Але він структурно нездатний будувати інститути, формувати команди однодумців (тільки підлеглих), визнавати помилки та вчитися на них.</p>
+
+            <div class="featured-box">
+                <p>Найкраще, що можна зробити для України та для самого Зеленського — це оточити його людьми, які компенсують його дефіцити, мають мужність говорити правду, і створюють системи, які працюватимуть незалежно від настрою лідера.</p>
+            </div>
+
+            <p>Чи це можливо? Тільки якщо він сам цього захоче. А нарцис рідко хоче того, що вимагає визнання власної неповноти.</p>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-line"></div>
+        <p class="footer-text">
+            Аналіз підготовлено на основі методології LITI (Lean-Ice Type Indicator)<br>
+            з використанням публічно доступних матеріалів.<br>
+            Не є клінічним діагнозом.
+        </p>
+    </footer>
+
+    <script>
+        // Navigation scroll
+        const nav = document.querySelector('.nav');
+        window.addEventListener('scroll', () => {
+            nav.classList.toggle('scrolled', window.scrollY > 80);
+        });
+
+        // Section reveal
+        const sections = document.querySelectorAll('.section');
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        sections.forEach(section => revealObserver.observe(section));
+
+        // Smooth scroll for nav
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', (e) => {
+                e.preventDefault();
+                const target = document.querySelector(link.getAttribute('href'));
+                if (target) target.scrollIntoView({ behavior: 'smooth' });
+            });
+        });
+    </script>
+</body>
+</html>

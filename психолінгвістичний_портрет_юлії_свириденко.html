@@ -1,0 +1,1068 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Психолінгвістичний портрет: Юлія Свириденко</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,500&family=Inter:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-primary: #0a0c10;
+            --bg-secondary: #0e1117;
+            --bg-tertiary: #151921;
+            --bg-card: #11141a;
+            --text-primary: #f0f2f5;
+            --text-secondary: #9ca3af;
+            --text-muted: #6b7280;
+            --accent-primary: #3b82f6;
+            --accent-secondary: #1d4ed8;
+            --accent-steel: #64748b;
+            --accent-light: #93c5fd;
+            --accent-warm: #e2e8f0;
+            --border-subtle: rgba(59, 130, 246, 0.12);
+            --border-accent: rgba(59, 130, 246, 0.3);
+            --gradient-accent: linear-gradient(135deg, #3b82f6 0%, #64748b 100%);
+            --gradient-steel: linear-gradient(135deg, #475569 0%, #1e293b 100%);
+            --shadow-glow: 0 0 60px rgba(59, 130, 246, 0.08);
+            --shadow-card: 0 8px 32px rgba(0, 0, 0, 0.4);
+            --font-display: 'Source Serif 4', Georgia, serif;
+            --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            --font-mono: 'IBM Plex Mono', monospace;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 18px;
+        }
+
+        body {
+            font-family: var(--font-body);
+            font-size: 1rem;
+            line-height: 1.8;
+            color: var(--text-primary);
+            background: var(--bg-primary);
+            overflow-x: hidden;
+            font-weight: 400;
+            letter-spacing: 0.01em;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        /* Subtle texture */
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 400 400' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+            opacity: 0.02;
+            pointer-events: none;
+            z-index: 1000;
+        }
+
+        /* Navigation */
+        .nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            padding: 1.25rem 2.5rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 100;
+            background: linear-gradient(180deg, rgba(10, 12, 16, 0.97) 0%, transparent 100%);
+            backdrop-filter: blur(12px);
+            transition: all 0.4s ease;
+        }
+
+        .nav.scrolled {
+            background: rgba(10, 12, 16, 0.98);
+            padding: 0.9rem 2.5rem;
+            border-bottom: 1px solid var(--border-subtle);
+        }
+
+        .nav-logo {
+            font-family: var(--font-mono);
+            font-size: 0.75rem;
+            font-weight: 500;
+            letter-spacing: 0.25em;
+            text-transform: uppercase;
+            color: var(--accent-primary);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            font-family: var(--font-body);
+            font-size: 0.8rem;
+            font-weight: 500;
+            letter-spacing: 0.05em;
+            color: var(--text-muted);
+            text-decoration: none;
+            transition: color 0.3s ease;
+            position: relative;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -6px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--accent-primary);
+            transition: width 0.3s ease;
+        }
+
+        .nav-links a:hover {
+            color: var(--text-primary);
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        /* Hero */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 6rem 2rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 35%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 800px;
+            height: 800px;
+            background: radial-gradient(circle, rgba(59, 130, 246, 0.06) 0%, transparent 60%);
+            pointer-events: none;
+        }
+
+        .hero-label {
+            font-family: var(--font-mono);
+            font-size: 0.7rem;
+            font-weight: 500;
+            letter-spacing: 0.35em;
+            text-transform: uppercase;
+            color: var(--accent-primary);
+            margin-bottom: 2rem;
+            opacity: 0;
+            transform: translateY(20px);
+            animation: fadeInUp 0.8s ease forwards;
+            animation-delay: 0.2s;
+        }
+
+        .hero-title {
+            font-family: var(--font-display);
+            font-size: clamp(2.5rem, 7vw, 5rem);
+            font-weight: 600;
+            letter-spacing: -0.02em;
+            line-height: 1.1;
+            margin-bottom: 1.5rem;
+            opacity: 0;
+            transform: translateY(30px);
+            animation: fadeInUp 1s ease forwards;
+            animation-delay: 0.4s;
+        }
+
+        .hero-title .name {
+            display: block;
+            background: var(--gradient-accent);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .hero-subtitle {
+            font-family: var(--font-display);
+            font-size: 1.2rem;
+            font-weight: 400;
+            font-style: italic;
+            color: var(--text-secondary);
+            max-width: 550px;
+            margin-bottom: 3rem;
+            opacity: 0;
+            transform: translateY(20px);
+            animation: fadeInUp 0.8s ease forwards;
+            animation-delay: 0.7s;
+        }
+
+        .hero-line {
+            width: 1px;
+            height: 70px;
+            background: linear-gradient(180deg, var(--accent-primary) 0%, transparent 100%);
+            opacity: 0;
+            animation: fadeIn 1s ease forwards;
+            animation-delay: 1s;
+        }
+
+        .scroll-hint {
+            position: absolute;
+            bottom: 2.5rem;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 0.6rem;
+            opacity: 0;
+            animation: fadeIn 1s ease forwards;
+            animation-delay: 1.3s;
+        }
+
+        .scroll-hint span {
+            font-family: var(--font-mono);
+            font-size: 0.65rem;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: var(--text-muted);
+        }
+
+        .scroll-hint::after {
+            content: '';
+            width: 1px;
+            height: 35px;
+            background: var(--accent-primary);
+            animation: scrollPulse 2s ease-in-out infinite;
+        }
+
+        @keyframes scrollPulse {
+            0%, 100% { transform: scaleY(0); transform-origin: top; opacity: 0.5; }
+            50% { transform: scaleY(1); transform-origin: top; opacity: 1; }
+        }
+
+        /* Content */
+        .content {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        /* Section */
+        .section {
+            padding: 5rem 0;
+            opacity: 0;
+            transform: translateY(40px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+
+        .section.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .section-header {
+            margin-bottom: 2.5rem;
+        }
+
+        .section-number {
+            font-family: var(--font-mono);
+            font-size: 0.7rem;
+            font-weight: 500;
+            letter-spacing: 0.25em;
+            color: var(--accent-primary);
+            margin-bottom: 0.8rem;
+            display: block;
+        }
+
+        .section-title {
+            font-family: var(--font-display);
+            font-size: clamp(1.6rem, 4vw, 2.2rem);
+            font-weight: 600;
+            letter-spacing: -0.01em;
+            line-height: 1.3;
+            margin-bottom: 1rem;
+        }
+
+        .section-line {
+            width: 50px;
+            height: 2px;
+            background: var(--gradient-accent);
+        }
+
+        /* Typography */
+        h3 {
+            font-family: var(--font-display);
+            font-size: 1.3rem;
+            font-weight: 600;
+            margin: 2rem 0 1rem;
+            color: var(--text-primary);
+        }
+
+        p {
+            margin-bottom: 1.3rem;
+            color: var(--text-secondary);
+            font-size: 1rem;
+            line-height: 1.85;
+        }
+
+        strong {
+            color: var(--text-primary);
+            font-weight: 600;
+        }
+
+        em {
+            font-style: italic;
+        }
+
+        /* Featured Box */
+        .featured-box {
+            background: var(--bg-card);
+            border-left: 3px solid var(--accent-primary);
+            padding: 1.75rem 2rem;
+            margin: 2rem 0;
+            position: relative;
+        }
+
+        .featured-box::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, rgba(59, 130, 246, 0.04) 0%, transparent 100%);
+            pointer-events: none;
+        }
+
+        .featured-box p {
+            font-family: var(--font-display);
+            font-size: 1.1rem;
+            line-height: 1.7;
+            margin: 0;
+            color: var(--text-primary);
+        }
+
+        /* Core Card */
+        .core-card {
+            background: var(--bg-secondary);
+            border: 1px solid var(--border-subtle);
+            padding: 2rem;
+            margin: 1.5rem 0;
+        }
+
+        .core-title {
+            font-family: var(--font-body);
+            font-size: 0.85rem;
+            font-weight: 600;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+            color: var(--accent-light);
+            margin-bottom: 1.25rem;
+        }
+
+        .core-item {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 0.9rem;
+            padding-bottom: 0.9rem;
+            border-bottom: 1px solid var(--border-subtle);
+        }
+
+        .core-item:last-child {
+            margin-bottom: 0;
+            padding-bottom: 0;
+            border-bottom: none;
+        }
+
+        .core-bullet {
+            width: 6px;
+            height: 6px;
+            background: var(--accent-primary);
+            border-radius: 50%;
+            flex-shrink: 0;
+            margin-top: 0.6rem;
+        }
+
+        .core-text {
+            color: var(--text-secondary);
+            line-height: 1.7;
+            font-size: 0.98rem;
+        }
+
+        /* Lists */
+        ul {
+            list-style: none;
+            margin: 1.25rem 0;
+        }
+
+        ul li {
+            position: relative;
+            padding-left: 1.4rem;
+            margin-bottom: 0.65rem;
+            color: var(--text-secondary);
+            line-height: 1.75;
+        }
+
+        ul li::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0.75em;
+            width: 6px;
+            height: 2px;
+            background: var(--accent-primary);
+        }
+
+        /* Trait Cards */
+        .trait-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-subtle);
+            padding: 1.75rem;
+            margin: 1.25rem 0;
+            transition: all 0.3s ease;
+        }
+
+        .trait-card:hover {
+            border-color: var(--border-accent);
+            box-shadow: var(--shadow-glow);
+        }
+
+        .trait-label {
+            font-family: var(--font-mono);
+            font-size: 0.7rem;
+            font-weight: 500;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            color: var(--accent-steel);
+            margin-bottom: 0.75rem;
+        }
+
+        .trait-title {
+            font-family: var(--font-display);
+            font-size: 1.1rem;
+            font-weight: 600;
+            margin-bottom: 0.75rem;
+            color: var(--text-primary);
+        }
+
+        .trait-text {
+            font-size: 0.95rem;
+            color: var(--text-secondary);
+            margin: 0;
+            line-height: 1.7;
+        }
+
+        /* Profile Blocks */
+        .profile-block {
+            background: var(--bg-secondary);
+            border: 1px solid var(--border-subtle);
+            padding: 2rem;
+            margin: 1.5rem 0;
+        }
+
+        .profile-title {
+            font-family: var(--font-body);
+            font-size: 0.85rem;
+            font-weight: 600;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+            color: var(--accent-light);
+            margin-bottom: 1rem;
+        }
+
+        .profile-content p {
+            margin-bottom: 0.8rem;
+        }
+
+        .profile-content p:last-child {
+            margin-bottom: 0;
+        }
+
+        /* Dual Column */
+        .dual-column {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.25rem;
+            margin: 1.5rem 0;
+        }
+
+        .column-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-subtle);
+            padding: 1.5rem;
+        }
+
+        .column-title {
+            font-family: var(--font-body);
+            font-size: 0.8rem;
+            font-weight: 600;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: var(--accent-primary);
+            margin-bottom: 1rem;
+        }
+
+        /* Driver Cards */
+        .driver-grid {
+            display: grid;
+            gap: 1rem;
+            margin: 1.5rem 0;
+        }
+
+        .driver-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-subtle);
+            padding: 1.5rem;
+            display: flex;
+            gap: 1.25rem;
+            transition: all 0.3s ease;
+        }
+
+        .driver-card:hover {
+            border-color: var(--border-accent);
+            transform: translateX(4px);
+        }
+
+        .driver-icon {
+            width: 40px;
+            height: 40px;
+            background: var(--gradient-steel);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            font-family: var(--font-mono);
+            font-size: 0.75rem;
+            font-weight: 600;
+            color: var(--accent-light);
+        }
+
+        .driver-content h4 {
+            font-family: var(--font-display);
+            font-size: 1rem;
+            font-weight: 600;
+            margin-bottom: 0.4rem;
+            color: var(--text-primary);
+        }
+
+        .driver-content p {
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+            margin: 0;
+            line-height: 1.6;
+        }
+
+        /* Shadow Card */
+        .shadow-card {
+            background: var(--bg-secondary);
+            border: 1px solid rgba(100, 116, 139, 0.2);
+            padding: 2rem;
+            margin: 1.5rem 0;
+            position: relative;
+        }
+
+        .shadow-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 4px;
+            height: 100%;
+            background: var(--accent-steel);
+        }
+
+        .shadow-title {
+            font-family: var(--font-body);
+            font-size: 0.8rem;
+            font-weight: 600;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: var(--accent-steel);
+            margin-bottom: 1.25rem;
+        }
+
+        /* Role Card */
+        .role-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-subtle);
+            padding: 1.25rem 1.5rem;
+            margin: 0.75rem 0;
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+        }
+
+        .role-bullet {
+            width: 8px;
+            height: 8px;
+            background: var(--accent-primary);
+            border-radius: 2px;
+            flex-shrink: 0;
+            margin-top: 0.5rem;
+        }
+
+        .role-text {
+            color: var(--text-secondary);
+            line-height: 1.7;
+            font-size: 0.98rem;
+        }
+
+        /* Conclusion Box */
+        .conclusion-box {
+            background: var(--bg-secondary);
+            border: 1px solid var(--border-accent);
+            padding: 2.5rem;
+            margin: 2rem 0;
+            text-align: center;
+        }
+
+        .conclusion-label {
+            font-family: var(--font-mono);
+            font-size: 0.7rem;
+            font-weight: 500;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: var(--accent-primary);
+            margin-bottom: 1.25rem;
+        }
+
+        .conclusion-text {
+            font-family: var(--font-display);
+            font-size: 1.15rem;
+            line-height: 1.7;
+            color: var(--text-primary);
+            margin: 0;
+        }
+
+        /* Footer */
+        .footer {
+            text-align: center;
+            padding: 4rem 2rem;
+            border-top: 1px solid var(--border-subtle);
+            margin-top: 2rem;
+        }
+
+        .footer-line {
+            width: 40px;
+            height: 2px;
+            background: var(--accent-primary);
+            margin: 0 auto 1.5rem;
+        }
+
+        .footer-text {
+            font-family: var(--font-body);
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            line-height: 1.8;
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            html {
+                font-size: 16px;
+            }
+
+            .nav {
+                padding: 1rem 1.25rem;
+            }
+
+            .nav-links {
+                display: none;
+            }
+
+            .hero {
+                padding: 4rem 1.5rem;
+            }
+
+            .content {
+                padding: 0 1.25rem;
+            }
+
+            .section {
+                padding: 3rem 0;
+            }
+
+            .dual-column {
+                grid-template-columns: 1fr;
+            }
+
+            .featured-box, .core-card, .profile-block, .shadow-card, .conclusion-box {
+                padding: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="nav-logo">Психопортрет</div>
+        <ul class="nav-links">
+            <li><a href="#core">Ядро</a></li>
+            <li><a href="#thinking">Мислення</a></li>
+            <li><a href="#emotional">Емоції</a></li>
+            <li><a href="#social">Соціальне</a></li>
+            <li><a href="#motivation">Мотивація</a></li>
+            <li><a href="#shadow">Тіні</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero -->
+    <header class="hero">
+        <span class="hero-label">Психолінгвістичний портрет</span>
+        <h1 class="hero-title">
+            <span class="name">Юлія Свириденко</span>
+        </h1>
+        <p class="hero-subtitle">Службовий флегматик із бронею: системний інтегратор у структурах влади</p>
+        <div class="hero-line"></div>
+        <div class="scroll-hint">
+            <span>Scroll</span>
+        </div>
+    </header>
+
+    <!-- Content -->
+    <main class="content">
+        <!-- Section 1: Core -->
+        <section id="core" class="section">
+            <div class="section-header">
+                <span class="section-number">01</span>
+                <h2 class="section-title">Базове ядро особистості</h2>
+                <div class="section-line"></div>
+            </div>
+
+            <p>Це людина з базово орієнтованою на інших психікою: фокус на підтримці, лояльності, збереженні стосунків і стабільності. Вона не про «яскраве Я», а про «щоб усе працювало і всі були більш-менш задоволені».</p>
+
+            <div class="core-card">
+                <div class="core-title">Внутрішнє ядро</div>
+                <div class="core-item">
+                    <div class="core-bullet"></div>
+                    <div class="core-text">високий рівень обов'язковості та відповідальності;</div>
+                </div>
+                <div class="core-item">
+                    <div class="core-bullet"></div>
+                    <div class="core-text">потреба бути корисною й потрібною;</div>
+                </div>
+                <div class="core-item">
+                    <div class="core-bullet"></div>
+                    <div class="core-text">орієнтація на правила, процедури, структуру;</div>
+                </div>
+                <div class="core-item">
+                    <div class="core-bullet"></div>
+                    <div class="core-text">значущість думки значущих інших (авторитетів, патронів, групи).</div>
+                </div>
+            </div>
+
+            <div class="featured-box">
+                <p>При цьому це не теплий плюшевий персонаж. Це <strong>«службовий флегматик із бронею»</strong>: зовні спокійна, врівноважена, емоційно контрольована, всередині постійна напруга від необхідності тримати систему в купі.</p>
+            </div>
+        </section>
+
+        <!-- Section 2: Thinking -->
+        <section id="thinking" class="section">
+            <div class="section-header">
+                <span class="section-number">02</span>
+                <h2 class="section-title">Стиль мислення та прийняття рішень</h2>
+                <div class="section-line"></div>
+            </div>
+
+            <p>Мислення переважно:</p>
+
+            <div class="driver-grid">
+                <div class="driver-card">
+                    <div class="driver-icon">E</div>
+                    <div class="driver-content">
+                        <h4>Експертно-операційне</h4>
+                        <p>деталізація, цифри, документи, процедури</p>
+                    </div>
+                </div>
+                <div class="driver-card">
+                    <div class="driver-icon">K</div>
+                    <div class="driver-content">
+                        <h4>Консервативно-обережне</h4>
+                        <p>мінімізація ризиків, опора на попередній досвід, на інструкції</p>
+                    </div>
+                </div>
+                <div class="driver-card">
+                    <div class="driver-icon">C</div>
+                    <div class="driver-content">
+                        <h4>Контекстуально-чутливе</h4>
+                        <p>добре відчуває «розклад сил» і підлаштовується під нього</p>
+                    </div>
+                </div>
+                <div class="driver-card">
+                    <div class="driver-icon">S</div>
+                    <div class="driver-content">
+                        <h4>Ситуативно-лояльне</h4>
+                        <p>рішення часто проходять фільтр «що потрібно тим, від кого все реально залежить»</p>
+                    </div>
+                </div>
+            </div>
+
+            <p>Її логіка не про прорив, а про контрольований рух у рамках заданого коридору. Вона акуратно інтегрує різні інтереси, але рідко ламає правила гри. Швидше знаходить варіанти, як виконати задачу так, щоб усі формально були прикриті.</p>
+        </section>
+
+        <!-- Section 3: Emotional -->
+        <section id="emotional" class="section">
+            <div class="section-header">
+                <span class="section-number">03</span>
+                <h2 class="section-title">Емоційно-волеві риси</h2>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="dual-column">
+                <div class="column-card">
+                    <div class="column-title">Емоційний профіль</div>
+                    <ul>
+                        <li>низька зовнішня експресивність, мало відкритих афектів;</li>
+                        <li>внутрішня вразливість до критики, але добре законсервована;</li>
+                        <li>схильність до тихих переживань, самозвинувачення, тривожних роздумів у фоновому режимі.</li>
+                    </ul>
+                </div>
+                <div class="column-card">
+                    <div class="column-title">Вольовий блок</div>
+                    <ul>
+                        <li>висока стійкість до тривалого навантаження;</li>
+                        <li>здатність «тягнути» нудну, технічну, рутинну роботу роками;</li>
+                        <li>готовність терпіти особистий дискомфорт заради збереження ролі та позиції;</li>
+                        <li>жорсткість проявляється не в вибухах, а в холодній наполегливості й відмові відступати.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="featured-box">
+                <p>Це тип, який не гримне кулаком по столу, а тихо, методично дотисне рішення через процедури, папери, погодження та «як треба».</p>
+            </div>
+        </section>
+
+        <!-- Section 4: Social -->
+        <section id="social" class="section">
+            <div class="section-header">
+                <span class="section-number">04</span>
+                <h2 class="section-title">Соціальна поведінка та комунікація</h2>
+                <div class="section-line"></div>
+            </div>
+
+            <p>Соціальна стратегія: <strong>«бути потрібною системі й контрольованою для ключових фігур»</strong>.</p>
+
+            <div class="profile-block">
+                <div class="profile-title">Особливості</div>
+                <div class="profile-content">
+                    <ul>
+                        <li>орієнтація на підтримку, узгодження, посередництво між сторонами;</li>
+                        <li>вміння говорити так, щоб не провокувати відкритих конфліктів;</li>
+                        <li>уважність до статусів, ієрархій, «чужих територій»;</li>
+                        <li>базова доброзичливість, яка з роками стала більш функціональною, ніж емоційною.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <p>Це не трибун і не харизматичний вождь. Це <strong>«внутрішній переговорник системи»</strong>, який націлений не на натовп, а на вузькі групи впливу. Вона радше знижує напругу, ніж створює її.</p>
+        </section>
+
+        <!-- Section 5: Motivation -->
+        <section id="motivation" class="section">
+            <div class="section-header">
+                <span class="section-number">05</span>
+                <h2 class="section-title">Мотивація та цінності</h2>
+                <div class="section-line"></div>
+            </div>
+
+            <h3>Ключові драйвери:</h3>
+
+            <div class="driver-grid">
+                <div class="driver-card">
+                    <div class="driver-icon">01</div>
+                    <div class="driver-content">
+                        <h4>Стабільність</h4>
+                        <p>безпека, передбачуваність, контроль над процесами</p>
+                    </div>
+                </div>
+                <div class="driver-card">
+                    <div class="driver-icon">02</div>
+                    <div class="driver-content">
+                        <h4>Визнання компетентності</h4>
+                        <p>бути «незамінним виконавцем», до якого звертаються, коли потрібно зробити складно, тихо і правильно</p>
+                    </div>
+                </div>
+                <div class="driver-card">
+                    <div class="driver-icon">03</div>
+                    <div class="driver-content">
+                        <h4>Належність до ядра системи</h4>
+                        <p>бути не на периферії, а в центрі рішень</p>
+                    </div>
+                </div>
+                <div class="driver-card">
+                    <div class="driver-icon">04</div>
+                    <div class="driver-content">
+                        <h4>Уникнення відкритої конфронтації</h4>
+                        <p>конфлікт для неї – витрата ресурсу, який краще вкласти в домовленості</p>
+                    </div>
+                </div>
+            </div>
+
+            <p>Декларовані цінності будуть про турботу, розвиток, економіку, соціальний баланс. Реальна ієрархія цінностей: збереження системи, виконання зобов'язань перед ключовими гравцями, недопущення хаосу.</p>
+        </section>
+
+        <!-- Section 6: Loyalty -->
+        <section class="section">
+            <div class="section-header">
+                <span class="section-number">06</span>
+                <h2 class="section-title">Лояльність, межі та жорсткість</h2>
+                <div class="section-line"></div>
+            </div>
+
+            <p>Базовий типаж орієнтований «до людей», але в умовах високої влади та тиску це переформатувалося в:</p>
+
+            <div class="core-card">
+                <div class="core-item">
+                    <div class="core-bullet"></div>
+                    <div class="core-text"><strong>контрольовану лояльність:</strong> емоційна близькість замінена на функціональну – лояльна до тих, з ким зв'язана зобов'язаннями й обміном ресурсів;</div>
+                </div>
+                <div class="core-item">
+                    <div class="core-bullet"></div>
+                    <div class="core-text"><strong>жорсткі внутрішні межі:</strong> коло довіри вузьке, більшість стосунків – утилітарні;</div>
+                </div>
+                <div class="core-item">
+                    <div class="core-bullet"></div>
+                    <div class="core-text"><strong>готовність до неприємних рішень,</strong> якщо це підтримує стабільність конструкції, яка її тримає;</div>
+                </div>
+                <div class="core-item">
+                    <div class="core-bullet"></div>
+                    <div class="core-text"><strong>відсутність потреби в публічній любові:</strong> важливіше довіра «верхнього поверху», ніж симпатія мас.</div>
+                </div>
+            </div>
+
+            <p>Жорсткість тут не характер психопата, а холодна дисциплінована готовність робити те, що очікується, навіть якщо це суперечить власному емоційному дискомфорту.</p>
+        </section>
+
+        <!-- Section 7: Shadow -->
+        <section id="shadow" class="section">
+            <div class="section-header">
+                <span class="section-number">07</span>
+                <h2 class="section-title">Тіньові сторони та ризики</h2>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="shadow-card">
+                <div class="shadow-title">Темний бік такого профілю</div>
+                <ul>
+                    <li>схильність легітимізувати сумнівні рішення, якщо вони йдуть від авторитетної для неї вертикалі;</li>
+                    <li>внутрішнє розщеплення між особистим сумлінням і вимогами ролі, яке з часом притуплюється;</li>
+                    <li>відсутність стратегічного радикалізму – вона рідко стане тим, хто скаже «так далі не можна»;</li>
+                    <li>емоційне вигорання, що маскується під ще більшу функціональність і холодність.</li>
+                </ul>
+            </div>
+
+            <p>Це профіль, який може довго тримати систему в робочому стані, але погано підходить для радикальних змін курсу. Вона адаптує себе під правила швидше, ніж намагається змінити самі правила.</p>
+        </section>
+
+        <!-- Section 8: Function -->
+        <section class="section">
+            <div class="section-header">
+                <span class="section-number">08</span>
+                <h2 class="section-title">Функціональна роль у владі</h2>
+                <div class="section-line"></div>
+            </div>
+
+            <p>У цій конфігурації особистість працює як:</p>
+
+            <div class="role-card">
+                <div class="role-bullet"></div>
+                <div class="role-text">інтегратор інтересів різних центрів впливу;</div>
+            </div>
+            <div class="role-card">
+                <div class="role-bullet"></div>
+                <div class="role-text">технічний гарант виконання прийнятих десь вище рішень;</div>
+            </div>
+            <div class="role-card">
+                <div class="role-bullet"></div>
+                <div class="role-text">стабілізатор, що тримає апарат від розвалу за рахунок дисципліни й робочої тиші;</div>
+            </div>
+            <div class="role-card">
+                <div class="role-bullet"></div>
+                <div class="role-text">«м'яко-жорсткий» менеджер, який не рве, а стягує систему тугими, але гнучкими зв'язками.</div>
+            </div>
+
+            <p>Це не той тип, який створює нову реальність. Це той тип, який забезпечує довгу, терплячу експлуатацію наявної.</p>
+        </section>
+
+        <!-- Conclusion -->
+        <section class="section">
+            <div class="conclusion-box">
+                <div class="conclusion-label">Короткий висновок</div>
+                <p class="conclusion-text">Це не монстр і не свята. Це класичний системний інтегратор із людяним ядром, який багато років шліфувався владою, поки емпатія стала інструментом, а лояльність – валютою.</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-line"></div>
+        <p class="footer-text">
+            Психолінгвістичний портрет<br>
+            Аналіз на основі публічних матеріалів
+        </p>
+    </footer>
+
+    <script>
+        // Navigation scroll
+        const nav = document.querySelector('.nav');
+        window.addEventListener('scroll', () => {
+            nav.classList.toggle('scrolled', window.scrollY > 80);
+        });
+
+        // Section reveal
+        const sections = document.querySelectorAll('.section');
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        sections.forEach(section => revealObserver.observe(section));
+
+        // Smooth scroll
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', (e) => {
+                e.preventDefault();
+                const target = document.querySelector(link.getAttribute('href'));
+                if (target) target.scrollIntoView({ behavior: 'smooth' });
+            });
+        });
+    </script>
+</body>
+</html>

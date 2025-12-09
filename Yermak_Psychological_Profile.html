@@ -1,0 +1,1599 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Психологічний профіль: Андрій Єрмак</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,500&family=Inter:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-primary: #0c0a0f;
+            --bg-secondary: #110e14;
+            --bg-tertiary: #18141d;
+            --bg-card: #13101a;
+            --text-primary: #f0eef5;
+            --text-secondary: #a8a3b3;
+            --text-muted: #6b6578;
+            --accent-primary: #8b5cf6;
+            --accent-secondary: #6d28d9;
+            --accent-dark: #4c1d95;
+            --accent-light: #c4b5fd;
+            --accent-warm: #ddd6fe;
+            --border-subtle: rgba(139, 92, 246, 0.12);
+            --border-accent: rgba(139, 92, 246, 0.3);
+            --gradient-accent: linear-gradient(135deg, #8b5cf6 0%, #4c1d95 100%);
+            --gradient-dark: linear-gradient(135deg, #18141d 0%, #0c0a0f 100%);
+            --shadow-glow: 0 0 60px rgba(139, 92, 246, 0.1);
+            --shadow-card: 0 8px 32px rgba(0, 0, 0, 0.5);
+            --font-display: 'Source Serif 4', Georgia, serif;
+            --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            --font-mono: 'IBM Plex Mono', monospace;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 18px;
+        }
+
+        body {
+            font-family: var(--font-body);
+            font-size: 1rem;
+            line-height: 1.8;
+            color: var(--text-primary);
+            background: var(--bg-primary);
+            overflow-x: hidden;
+            font-weight: 400;
+            letter-spacing: 0.01em;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        /* Texture */
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 400 400' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+            opacity: 0.025;
+            pointer-events: none;
+            z-index: 1000;
+        }
+
+        /* Navigation */
+        .nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            padding: 1.25rem 2.5rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 100;
+            background: linear-gradient(180deg, rgba(12, 10, 15, 0.97) 0%, transparent 100%);
+            backdrop-filter: blur(12px);
+            transition: all 0.4s ease;
+        }
+
+        .nav.scrolled {
+            background: rgba(12, 10, 15, 0.98);
+            padding: 0.9rem 2.5rem;
+            border-bottom: 1px solid var(--border-subtle);
+        }
+
+        .nav-logo {
+            font-family: var(--font-mono);
+            font-size: 0.75rem;
+            font-weight: 500;
+            letter-spacing: 0.25em;
+            text-transform: uppercase;
+            color: var(--accent-primary);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            font-family: var(--font-body);
+            font-size: 0.8rem;
+            font-weight: 500;
+            letter-spacing: 0.05em;
+            color: var(--text-muted);
+            text-decoration: none;
+            transition: color 0.3s ease;
+            position: relative;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -6px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--accent-primary);
+            transition: width 0.3s ease;
+        }
+
+        .nav-links a:hover {
+            color: var(--text-primary);
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        /* Hero */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 6rem 2rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 35%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 900px;
+            height: 900px;
+            background: radial-gradient(circle, rgba(139, 92, 246, 0.07) 0%, transparent 60%);
+            pointer-events: none;
+        }
+
+        .hero-label {
+            font-family: var(--font-mono);
+            font-size: 0.7rem;
+            font-weight: 500;
+            letter-spacing: 0.35em;
+            text-transform: uppercase;
+            color: var(--accent-primary);
+            margin-bottom: 2rem;
+            opacity: 0;
+            transform: translateY(20px);
+            animation: fadeInUp 0.8s ease forwards;
+            animation-delay: 0.2s;
+        }
+
+        .hero-title {
+            font-family: var(--font-display);
+            font-size: clamp(2.5rem, 7vw, 5rem);
+            font-weight: 600;
+            letter-spacing: -0.02em;
+            line-height: 1.1;
+            margin-bottom: 1.5rem;
+            opacity: 0;
+            transform: translateY(30px);
+            animation: fadeInUp 1s ease forwards;
+            animation-delay: 0.4s;
+        }
+
+        .hero-title .name {
+            display: block;
+            background: var(--gradient-accent);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .hero-subtitle {
+            font-family: var(--font-display);
+            font-size: 1.15rem;
+            font-weight: 400;
+            font-style: italic;
+            color: var(--text-secondary);
+            max-width: 650px;
+            margin-bottom: 3rem;
+            opacity: 0;
+            transform: translateY(20px);
+            animation: fadeInUp 0.8s ease forwards;
+            animation-delay: 0.7s;
+            line-height: 1.6;
+        }
+
+        .hero-line {
+            width: 1px;
+            height: 70px;
+            background: linear-gradient(180deg, var(--accent-primary) 0%, transparent 100%);
+            opacity: 0;
+            animation: fadeIn 1s ease forwards;
+            animation-delay: 1s;
+        }
+
+        .scroll-hint {
+            position: absolute;
+            bottom: 2.5rem;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 0.6rem;
+            opacity: 0;
+            animation: fadeIn 1s ease forwards;
+            animation-delay: 1.3s;
+        }
+
+        .scroll-hint span {
+            font-family: var(--font-mono);
+            font-size: 0.65rem;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: var(--text-muted);
+        }
+
+        .scroll-hint::after {
+            content: '';
+            width: 1px;
+            height: 35px;
+            background: var(--accent-primary);
+            animation: scrollPulse 2s ease-in-out infinite;
+        }
+
+        @keyframes scrollPulse {
+            0%, 100% { transform: scaleY(0); transform-origin: top; opacity: 0.5; }
+            50% { transform: scaleY(1); transform-origin: top; opacity: 1; }
+        }
+
+        /* Content */
+        .content {
+            max-width: 820px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        /* Section */
+        .section {
+            padding: 5rem 0;
+            opacity: 0;
+            transform: translateY(40px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+
+        .section.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .section-header {
+            margin-bottom: 2.5rem;
+        }
+
+        .section-number {
+            font-family: var(--font-mono);
+            font-size: 0.7rem;
+            font-weight: 500;
+            letter-spacing: 0.25em;
+            color: var(--accent-primary);
+            margin-bottom: 0.8rem;
+            display: block;
+        }
+
+        .section-title {
+            font-family: var(--font-display);
+            font-size: clamp(1.6rem, 4vw, 2.2rem);
+            font-weight: 600;
+            letter-spacing: -0.01em;
+            line-height: 1.3;
+            margin-bottom: 1rem;
+        }
+
+        .section-line {
+            width: 50px;
+            height: 2px;
+            background: var(--gradient-accent);
+        }
+
+        /* Typography */
+        h3 {
+            font-family: var(--font-display);
+            font-size: 1.25rem;
+            font-weight: 600;
+            margin: 2rem 0 1rem;
+            color: var(--text-primary);
+        }
+
+        h4 {
+            font-family: var(--font-display);
+            font-size: 1.1rem;
+            font-weight: 500;
+            margin: 1.5rem 0 0.75rem;
+            color: var(--accent-light);
+        }
+
+        p {
+            margin-bottom: 1.25rem;
+            color: var(--text-secondary);
+            font-size: 1rem;
+            line-height: 1.85;
+        }
+
+        strong {
+            color: var(--text-primary);
+            font-weight: 600;
+        }
+
+        /* Featured Box */
+        .featured-box {
+            background: var(--bg-card);
+            border-left: 3px solid var(--accent-primary);
+            padding: 1.75rem 2rem;
+            margin: 2rem 0;
+            position: relative;
+        }
+
+        .featured-box::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, rgba(139, 92, 246, 0.04) 0%, transparent 100%);
+            pointer-events: none;
+        }
+
+        .featured-box p {
+            font-family: var(--font-display);
+            font-size: 1.05rem;
+            line-height: 1.7;
+            margin: 0;
+            color: var(--text-primary);
+        }
+
+        /* Metaphor Box */
+        .metaphor-box {
+            background: var(--bg-secondary);
+            border: 1px solid var(--border-accent);
+            padding: 2rem;
+            margin: 2rem 0;
+            position: relative;
+        }
+
+        .metaphor-label {
+            font-family: var(--font-mono);
+            font-size: 0.7rem;
+            font-weight: 500;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: var(--accent-primary);
+            margin-bottom: 1rem;
+        }
+
+        .metaphor-text {
+            font-family: var(--font-display);
+            font-size: 1.1rem;
+            font-style: italic;
+            line-height: 1.7;
+            color: var(--accent-warm);
+            margin: 0;
+        }
+
+        /* Tables */
+        .data-table {
+            width: 100%;
+            margin: 1.5rem 0;
+            border-collapse: collapse;
+        }
+
+        .data-table th,
+        .data-table td {
+            padding: 1rem;
+            text-align: left;
+            border-bottom: 1px solid var(--border-subtle);
+            font-size: 0.95rem;
+        }
+
+        .data-table th {
+            font-family: var(--font-body);
+            font-weight: 600;
+            color: var(--accent-light);
+            background: var(--bg-secondary);
+        }
+
+        .data-table td {
+            color: var(--text-secondary);
+        }
+
+        .data-table tr:hover td {
+            background: var(--bg-card);
+        }
+
+        /* Lists */
+        ul, ol {
+            list-style: none;
+            margin: 1.25rem 0;
+        }
+
+        ul li, ol li {
+            position: relative;
+            padding-left: 1.4rem;
+            margin-bottom: 0.65rem;
+            color: var(--text-secondary);
+            line-height: 1.75;
+        }
+
+        ul li::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0.75em;
+            width: 6px;
+            height: 2px;
+            background: var(--accent-primary);
+        }
+
+        ol {
+            counter-reset: item;
+        }
+
+        ol li {
+            counter-increment: item;
+        }
+
+        ol li::before {
+            content: counter(item) ".";
+            position: absolute;
+            left: 0;
+            font-family: var(--font-mono);
+            font-size: 0.8rem;
+            color: var(--accent-primary);
+        }
+
+        /* Cards */
+        .card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-subtle);
+            padding: 1.75rem;
+            margin: 1.25rem 0;
+            transition: all 0.3s ease;
+        }
+
+        .card:hover {
+            border-color: var(--border-accent);
+            box-shadow: var(--shadow-glow);
+        }
+
+        .card-title {
+            font-family: var(--font-display);
+            font-size: 1.1rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            color: var(--text-primary);
+        }
+
+        /* Analysis Cards */
+        .analysis-card {
+            background: var(--bg-secondary);
+            border: 1px solid var(--border-subtle);
+            padding: 2rem;
+            margin: 1.5rem 0;
+            position: relative;
+        }
+
+        .analysis-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 4px;
+            height: 100%;
+            background: var(--gradient-accent);
+        }
+
+        .analysis-number {
+            font-family: var(--font-mono);
+            font-size: 0.7rem;
+            font-weight: 500;
+            letter-spacing: 0.15em;
+            color: var(--accent-primary);
+            margin-bottom: 0.5rem;
+        }
+
+        .analysis-title {
+            font-family: var(--font-display);
+            font-size: 1.2rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            color: var(--text-primary);
+        }
+
+        /* Strength/Weakness Grid */
+        .trait-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1rem;
+            margin: 1.5rem 0;
+        }
+
+        .trait-item {
+            background: var(--bg-card);
+            border: 1px solid var(--border-subtle);
+            padding: 1.5rem;
+            transition: all 0.3s ease;
+        }
+
+        .trait-item:hover {
+            border-color: var(--border-accent);
+            transform: translateY(-2px);
+        }
+
+        .trait-number {
+            font-family: var(--font-display);
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: var(--accent-primary);
+            opacity: 0.5;
+            margin-bottom: 0.5rem;
+        }
+
+        .trait-title {
+            font-family: var(--font-display);
+            font-size: 1rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            color: var(--text-primary);
+        }
+
+        .trait-desc {
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+            margin: 0;
+            line-height: 1.65;
+        }
+
+        /* Recommendation Cards */
+        .rec-card {
+            background: var(--bg-secondary);
+            border: 1px solid var(--border-subtle);
+            padding: 1.75rem;
+            margin: 1.25rem 0;
+        }
+
+        .rec-number {
+            font-family: var(--font-mono);
+            font-size: 0.7rem;
+            letter-spacing: 0.15em;
+            color: var(--accent-light);
+            margin-bottom: 0.5rem;
+        }
+
+        .rec-title {
+            font-family: var(--font-display);
+            font-size: 1.1rem;
+            font-weight: 600;
+            margin-bottom: 0.75rem;
+            color: var(--text-primary);
+        }
+
+        /* Team Section */
+        .team-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-subtle);
+            padding: 1.5rem;
+            margin: 1rem 0;
+        }
+
+        .team-role {
+            font-family: var(--font-body);
+            font-size: 0.8rem;
+            font-weight: 600;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: var(--accent-light);
+            margin-bottom: 0.5rem;
+        }
+
+        .team-title {
+            font-family: var(--font-display);
+            font-size: 1.05rem;
+            font-weight: 600;
+            margin-bottom: 0.75rem;
+            color: var(--text-primary);
+        }
+
+        /* Danger Cards */
+        .danger-card {
+            background: var(--bg-card);
+            border: 1px solid rgba(139, 92, 246, 0.2);
+            padding: 1.25rem 1.5rem;
+            margin: 0.75rem 0;
+        }
+
+        .danger-title {
+            font-family: var(--font-body);
+            font-size: 0.95rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            color: var(--accent-primary);
+        }
+
+        .danger-text {
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+            margin: 0;
+        }
+
+        /* Scenario Cards */
+        .scenario-card {
+            background: var(--bg-secondary);
+            border: 1px solid var(--border-subtle);
+            padding: 1.5rem;
+            margin: 1rem 0;
+        }
+
+        .scenario-title {
+            font-family: var(--font-display);
+            font-size: 1rem;
+            font-weight: 600;
+            margin-bottom: 0.75rem;
+            color: var(--accent-light);
+        }
+
+        .scenario-label {
+            font-family: var(--font-mono);
+            font-size: 0.65rem;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: var(--text-muted);
+            margin-bottom: 0.25rem;
+        }
+
+        /* Conclusion */
+        .conclusion-box {
+            background: var(--bg-secondary);
+            border: 1px solid var(--border-accent);
+            padding: 2.5rem;
+            margin: 2rem 0;
+        }
+
+        .conclusion-label {
+            font-family: var(--font-mono);
+            font-size: 0.7rem;
+            font-weight: 500;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: var(--accent-primary);
+            margin-bottom: 1rem;
+        }
+
+        .conclusion-text {
+            font-family: var(--font-display);
+            font-size: 1.1rem;
+            line-height: 1.7;
+            color: var(--text-primary);
+            margin-bottom: 1rem;
+        }
+
+        .conclusion-text:last-child {
+            margin-bottom: 0;
+        }
+
+        /* Footer */
+        .footer {
+            text-align: center;
+            padding: 4rem 2rem;
+            border-top: 1px solid var(--border-subtle);
+            margin-top: 2rem;
+        }
+
+        .footer-line {
+            width: 40px;
+            height: 2px;
+            background: var(--accent-primary);
+            margin: 0 auto 1.5rem;
+        }
+
+        .footer-text {
+            font-family: var(--font-body);
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            line-height: 1.8;
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            html {
+                font-size: 16px;
+            }
+
+            .nav {
+                padding: 1rem 1.25rem;
+            }
+
+            .nav-links {
+                display: none;
+            }
+
+            .hero {
+                padding: 4rem 1.5rem;
+            }
+
+            .content {
+                padding: 0 1.25rem;
+            }
+
+            .section {
+                padding: 3rem 0;
+            }
+
+            .trait-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .data-table {
+                font-size: 0.85rem;
+            }
+
+            .data-table th,
+            .data-table td {
+                padding: 0.75rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="nav-logo">Психопрофіль</div>
+        <ul class="nav-links">
+            <li><a href="#paradox">Парадокс</a></li>
+            <li><a href="#analysis">Аналіз</a></li>
+            <li><a href="#strengths">Сильні</a></li>
+            <li><a href="#weaknesses">Слабкі</a></li>
+            <li><a href="#recommendations">Рекомендації</a></li>
+            <li><a href="#team">Команда</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero -->
+    <header class="hero">
+        <span class="hero-label">Психологічний профіль</span>
+        <h1 class="hero-title">
+            <span class="name">Андрій Єрмак</span>
+        </h1>
+        <p class="hero-subtitle">Високоорганізований інтровертний стратег із шизоїдною емоційною структурою, який компенсує внутрішню відстороненість через побудову систем контролю</p>
+        <div class="hero-line"></div>
+        <div class="scroll-hint">
+            <span>Scroll</span>
+        </div>
+    </header>
+
+    <!-- Content -->
+    <main class="content">
+        <!-- General -->
+        <section class="section">
+            <div class="section-header">
+                <span class="section-number">01</span>
+                <h2 class="section-title">Загальна картина</h2>
+                <div class="section-line"></div>
+            </div>
+
+            <h3>Типологічний портрет в одному реченні</h3>
+
+            <div class="featured-box">
+                <p><strong>Це високоорганізований інтровертний стратег (ISFJ, Флегматик, висока сумлінність) із шизоїдною емоційною структурою, який компенсує внутрішню відстороненість від людей через побудову досконалих систем контролю та накопичення інструментальної влади на помаранчевому рівні досягнень.</strong></p>
+            </div>
+
+            <div class="metaphor-box">
+                <div class="metaphor-label">Метафора</div>
+                <p class="metaphor-text">Уяви архітектора, який будує величезний палац, але сам живе в маленькій кімнаті в підвалі. Він знає кожен коридор, кожні двері, кожну таємну кімнату. Він контролює, хто куди ходить. Але він не господар палацу — він його механік. І йому так комфортніше.</p>
+            </div>
+        </section>
+
+        <!-- Paradox -->
+        <section id="paradox" class="section">
+            <div class="section-header">
+                <span class="section-number">02</span>
+                <h2 class="section-title">Центральний парадокс профілю</h2>
+                <div class="section-line"></div>
+            </div>
+
+            <p>Найцікавіше в цьому профілі — це <strong>радикальна суперечність між психологічною структурою та соціальною роллю</strong>:</p>
+
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th>Що очікується від профілю</th>
+                        <th>Що маємо в реальності</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Шизоїд уникає людей</td>
+                        <td>Керівник найбільшого центру влади в країні</td>
+                    </tr>
+                    <tr>
+                        <td>Флегматик — повільний, пасивний</td>
+                        <td>Активний переговорник на найвищому рівні</td>
+                    </tr>
+                    <tr>
+                        <td>Енеаграма 5 (Мислитель) — в бібліотеці, за книжками</td>
+                        <td>Оперує реальною "брудною" політикою</td>
+                    </tr>
+                    <tr>
+                        <td>"Від людей" за Хорні — ізоляція</td>
+                        <td>Постійні переговори зі світовими лідерами</td>
+                    </tr>
+                    <tr>
+                        <td>Низька екстраверсія — не лідер</td>
+                        <td>Другий за впливом у країні</td>
+                    </tr>
+                    <tr>
+                        <td>ISFJ — "служитель", допоміжна роль</td>
+                        <td>Фактичний центр прийняття рішень</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3>Пояснення парадоксу</h3>
+
+            <p>Єрмак <strong>не порушує свою шизоїдну природу — він її монетизує</strong>.</p>
+
+            <p>Він знайшов ідеальну нішу: позицію, де можна мати максимальний вплив при мінімальній публічній експозиції та емоційній залученості. Він не лідер-натхненник, а <strong>лідер-механік</strong>. Він працює з владою як з механізмом, не з людьми як з людьми.</p>
+
+            <p>Висока сумлінність тут критична — вона дозволяє йому бути <strong>надійним</strong> для тих, від кого він залежить. Президент може на нього покластися не тому, що Єрмак його любить, а тому, що Єрмак <strong>системно виконує свою функцію</strong>.</p>
+        </section>
+
+        <!-- Detailed Analysis -->
+        <section id="analysis" class="section">
+            <div class="section-header">
+                <span class="section-number">03</span>
+                <h2 class="section-title">Детальний аналіз по типологіях</h2>
+                <div class="section-line"></div>
+            </div>
+
+            <!-- Schizoid -->
+            <div class="analysis-card">
+                <div class="analysis-number">01</div>
+                <h3 class="analysis-title">Шизоїдний тип (Ненсі Маквільямс) — Ядро профілю</h3>
+
+                <p>Це <strong>серце його особистості</strong>. Шизоїдна організація — це не "холодність" у побутовому сенсі, а специфічний спосіб бути у світі.</p>
+
+                <h4>Ключові характеристики шизоїдності</h4>
+
+                <p><strong>Базове переживання:</strong> "Я відрізняюся від інших. Справжній контакт небезпечний — він може мене поглинути або знищити. Безпечніше спостерігати збоку."</p>
+
+                <h4>Як це проявляється в Єрмака:</h4>
+
+                <ol>
+                    <li><strong>Емоційна відстороненість при фізичній присутності</strong> — Він завжди поруч із центром влади, але описується як "сірий кардинал". Це ідеальна шизоїдна позиція: максимальний вплив при мінімальній емоційній залученості.</li>
+                    <li><strong>Інтелектуалізація замість переживання</strong> — "Став продюсером випадково" — типова шизоїдна раціоналізація емоційного вибору.</li>
+                    <li><strong>Відсутність публічної персони</strong> — На відміну від інших політиків, він не будує публічний образ. Йому це не потрібно, бо він не отримує задоволення від визнання.</li>
+                    <li><strong>Контроль через дистанцію</strong> — Він не "входить" у стосунки — він їх організовує. Позиція посередника — це завжди позиція "між", а не "всередині".</li>
+                </ol>
+
+                <h4>Глибинна динаміка</h4>
+
+                <p>Шизоїд відчуває, що справжня близькість небезпечна. Тому він створює системи контролю, де він завжди залишається трохи осторонь.</p>
+
+                <div class="featured-box">
+                    <p><strong>Посада керівника Офісу Президента — це ідеальна шизоїдна позиція:</strong> ти в центрі всього, але ніхто не бачить твого справжнього обличчя. Ти контролюєш доступ до першої особи, але сам не є об'єктом уваги.</p>
+                </div>
+
+                <h4>Важливе уточнення</h4>
+
+                <p>Середня доброзичливість (а не низька) означає, що Єрмак <strong>не є соціопатом</strong>. Він здатний до співпереживання, але воно не є його основним режимом. Він може бути добрим, коли це не загрожує його автономії. Це робить його профіль менш патологічним і більш адаптивним.</p>
+            </div>
+
+            <!-- ISFJ -->
+            <div class="analysis-card">
+                <div class="analysis-number">02</div>
+                <h3 class="analysis-title">ISFJ (MBTI) — "Захисник" у нетиповій ролі</h3>
+
+                <p>ISFJ в позиції влади — це не парадокс, а специфічна стратегія.</p>
+
+                <h4>Когнітивні функції</h4>
+
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Функція</th>
+                            <th>Як проявляється в Єрмака</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Si (домінантна)</strong> — інтровертне відчуття</td>
+                            <td>Пам'ятає ВСІ деталі: домовленості, зв'язки, слабкості, обіцянки. Це робить його незамінним. Він — живий архів.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Fe (допоміжна)</strong> — екстравертне почуття</td>
+                            <td>Розуміє соціальну динаміку, "читає" людей. Але використовує це для прогнозування, а не для справжнього зв'язку.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Ti (третинна)</strong> — інтровертне мислення</td>
+                            <td>Аналізує системи, знаходить вразливості, будує логічні конструкції.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Ne (підпорядкована)</strong> — екстравертна інтуїція</td>
+                            <td>Найслабша функція. Пояснює його прив'язаність до перевірених схем та недовіру до радикально нового.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h4>ISFJ + Шизоїд = унікальна комбінація</h4>
+
+                <p>Класичний ISFJ служить з любові та відданості. Єрмак служить з <strong>потреби в структурі та контролі</strong>.</p>
+
+                <p>Президент для нього — не друг (шизоїди рідко мають друзів у звичному сенсі), а <strong>функціональний центр</strong>, навколо якого він будує свою систему. Це не цинізм — це його спосіб бути корисним, залишаючись захищеним.</p>
+            </div>
+
+            <!-- Big Five -->
+            <div class="analysis-card">
+                <div class="analysis-number">03</div>
+                <h3 class="analysis-title">Big Five — Профіль</h3>
+
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Фактор</th>
+                            <th>Рівень</th>
+                            <th>Інтерпретація для Єрмака</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Openness</strong></td>
+                            <td>Низька</td>
+                            <td>Консервативний, прагматичний, скептичний до нових ідей. Віддає перевагу перевіреним методам.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Conscientiousness</strong></td>
+                            <td><strong>Висока</strong></td>
+                            <td>Організований, надійний, системний. Виконує зобов'язання. Це його "валюта" у стосунках.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Extraversion</strong></td>
+                            <td>Низька</td>
+                            <td>Виснажується від людей, потребує самотності для відновлення.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Agreeableness</strong></td>
+                            <td><strong>Середня</strong></td>
+                            <td>Здатний до компромісів та співпраці, але не за рахунок своїх інтересів.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Neuroticism</strong></td>
+                            <td>Низька</td>
+                            <td>Емоційно стабільний, холоднокровний. Не панікує, не драматизує.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h4>Що цей профіль означає</h4>
+
+                <p><strong>Низька O + Висока C = надійний консерватор</strong> — Він не експериментує заради експерименту. Він вдосконалює існуючі системи. Він передбачуваний у своїх методах.</p>
+
+                <p><strong>Низька E + Низька N = "тиха скеля"</strong> — Емоційно рівний. Не показує ні ентузіазму, ні паніки. Його важко вивести з рівноваги.</p>
+
+                <p><strong>Середня A = прагматичний співробітник</strong> — Він не альтруїст, але й не хижак. Він співпрацює, коли це вигідно.</p>
+            </div>
+
+            <!-- DISC -->
+            <div class="analysis-card">
+                <div class="analysis-number">04</div>
+                <h3 class="analysis-title">DISC: D (Домінування)</h3>
+
+                <p>Домінування при низькій екстраверсії — це <strong>тиха влада</strong>.</p>
+
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Типове D</th>
+                            <th>D у Єрмака</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Голосний, помітний</td>
+                            <td>Тихий, непомітний</td>
+                        </tr>
+                        <tr>
+                            <td>Публічний тиск</td>
+                            <td>Закулісний контроль</td>
+                        </tr>
+                        <tr>
+                            <td>Харизматичне лідерство</td>
+                            <td>Системне управління</td>
+                        </tr>
+                        <tr>
+                            <td>"Я головний"</td>
+                            <td>"Я контролюю, хто до кого має доступ"</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Це <strong>структурне домінування</strong>, а не харизматичне. Він не наказує — він організовує простір так, що інші роблять те, що йому потрібно.</p>
+            </div>
+
+            <!-- Enneagram 5 -->
+            <div class="analysis-card">
+                <div class="analysis-number">05</div>
+                <h3 class="analysis-title">Енеаграма 5: Мислитель</h3>
+
+                <p><strong>Базовий страх Типу 5:</strong> "Я некомпетентний, порожній, нездатний справитися."</p>
+
+                <p><strong>Базова стратегія:</strong> Накопичувати знання, ресурси, контроль — щоб ніколи не опинитися в ситуації безпорадності.</p>
+
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Аспект</th>
+                            <th>Прояв у Єрмака</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Збір інформації</strong></td>
+                            <td>Юрист, продюсер — позиції, де знаєш більше, ніж інші</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Позиція посередника</strong></td>
+                            <td>Завжди знаєш обидві сторони угоди</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Контроль над потоками</strong></td>
+                            <td>Інформаційні, кадрові, фінансові</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Скупість на емоції</strong></td>
+                            <td>Економить внутрішні ресурси</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Спостерігач, а не учасник</strong></td>
+                            <td>Бачить систему ззовні</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h4>Тип 5 + Висока сумлінність</h4>
+
+                <p>Це важлива комбінація. Типові "п'ятірки" часто дезорганізовані — вони занурюються в знання і забувають про практику.</p>
+
+                <p>Висока сумлінність робить Єрмака <strong>"п'ятіркою, яка виконує"</strong> — він не просто накопичує інформацію, він її систематизує та використовує.</p>
+            </div>
+
+            <!-- Karen Horney -->
+            <div class="analysis-card">
+                <div class="analysis-number">06</div>
+                <h3 class="analysis-title">Карен Хорні: "Від людей"</h3>
+
+                <p>Три типи невротичних рішень за Хорні:</p>
+                <ul>
+                    <li>До людей (залежність)</li>
+                    <li>Проти людей (агресія)</li>
+                    <li><strong>Від людей (відстороненість)</strong> ← Єрмак</li>
+                </ul>
+
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Аспект</th>
+                            <th>Прояв</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Базова тривога</strong></td>
+                            <td>"Люди непередбачувані та потенційно небезпечні"</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Стратегія</strong></td>
+                            <td>"Тримай дистанцію, контролюй взаємодію"</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Ідеалізований образ себе</strong></td>
+                            <td>"Я самодостатній, мені ніхто не потрібен"</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Парадокс</strong></td>
+                            <td>Він серед людей, але <strong>не з ними</strong></td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h4>Середня доброзичливість як пом'якшення</h4>
+
+                <p>"Від людей" з низькою доброзичливістю = холодний маніпулятор.<br>
+                "Від людей" з середньою доброзичливістю = <strong>обережний прагматик</strong>.</p>
+
+                <p>Він не відкидає людей — він просто не дає їм підійти занадто близько.</p>
+            </div>
+
+            <!-- Spiral Dynamics -->
+            <div class="analysis-card">
+                <div class="analysis-number">07</div>
+                <h3 class="analysis-title">Спіральна динаміка: Помаранчевий (5)</h3>
+
+                <p>Помаранчевий рівень — це рівень досягнень, успіху, ефективності.</p>
+
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Аспект</th>
+                            <th>Прояв</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Основна цінність</strong></td>
+                            <td>Успіх, досягнення, результат</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Мотивація</strong></td>
+                            <td>"Хто більше досяг — той кращий"</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Підхід</strong></td>
+                            <td>Стратегічне мислення, ефективність</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Ставлення до правил</strong></td>
+                            <td>Правила — інструмент, не догма</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Метрики</strong></td>
+                            <td>Все вимірюється</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h4>Помаранчевий + Шизоїд = холодний прагматизм</h4>
+
+                <p>Він не "горить" досягненнями як нарцис. Він накопичує владу як ресурс, як страховку від безпорадності (Тип 5).</p>
+
+                <p>Це <strong>функціональний помаранчевий</strong> — без ентузіазму, без місії, без "чому". Влада заради влади, контроль заради контролю.</p>
+            </div>
+
+            <!-- Adizes & Temperament -->
+            <div class="analysis-card">
+                <div class="analysis-number">08</div>
+                <h3 class="analysis-title">Адізес: E (Підприємець) + Флегматик</h3>
+
+                <p>E у системі Адізес — це орієнтація на можливості, готовність ризикувати, ініціювання змін, бачення перспектив.</p>
+
+                <h4>Парадокс</h4>
+
+                <p>E зазвичай екстравертний та енергійний. У Єрмака це <strong>"тихий E"</strong> — він бачить можливості, але реалізує їх через системи, а не через особисту харизму.</p>
+
+                <p>Його продюсерська діяльність — це прояв E: він бачить проект, збирає ресурси, організовує процес. Але він не режисер (не творець контенту) — він організатор.</p>
+
+                <h4>Флегматик (4 темпераменти)</h4>
+
+                <p>Флегматик — це повільна реакція на стимули, емоційна рівність, терпіння та витривалість, відсутність імпульсивності, стабільність.</p>
+
+                <div class="featured-box">
+                    <p>Для "сірого кардинала" — <strong>ідеальний темперамент</strong>. Він може чекати роками, не проявляючи емоцій, поки не настане потрібний момент. Він не реагує на провокації. Він не втрачає голову ні від успіхів, ні від невдач.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Strengths -->
+        <section id="strengths" class="section">
+            <div class="section-header">
+                <span class="section-number">04</span>
+                <h2 class="section-title">Сильні сторони</h2>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="trait-grid">
+                <div class="trait-item">
+                    <div class="trait-number">01</div>
+                    <h4 class="trait-title">Системне мислення</h4>
+                    <p class="trait-desc">Бачить зв'язки між елементами, будує структури, пам'ятає деталі. Здатний утримувати в голові складні системи взаємозв'язків.</p>
+                </div>
+                <div class="trait-item">
+                    <div class="trait-number">02</div>
+                    <h4 class="trait-title">Надійність</h4>
+                    <p class="trait-desc">Виконує зобов'язання. На нього можна покластися. Це його головна "валюта" у стосунках із керівництвом та партнерами.</p>
+                </div>
+                <div class="trait-item">
+                    <div class="trait-number">03</div>
+                    <h4 class="trait-title">Холоднокровність</h4>
+                    <p class="trait-desc">Не приймає емоційних рішень, не піддається паніці. В кризових ситуаціях залишається функціональним.</p>
+                </div>
+                <div class="trait-item">
+                    <div class="trait-number">04</div>
+                    <h4 class="trait-title">Терпіння</h4>
+                    <p class="trait-desc">Може грати "довгу гру" роками. Не потребує швидких результатів для підтримки мотивації.</p>
+                </div>
+                <div class="trait-item">
+                    <div class="trait-number">05</div>
+                    <h4 class="trait-title">Непомітність</h4>
+                    <p class="trait-desc">Його важко атакувати, бо він не створює публічних мішеней. Він не дає матеріалу для критики.</p>
+                </div>
+                <div class="trait-item">
+                    <div class="trait-number">06</div>
+                    <h4 class="trait-title">Пам'ять на деталі</h4>
+                    <p class="trait-desc">Ідеальна пам'ять на зобов'язання, слабкості, домовленості. Ніщо не забувається.</p>
+                </div>
+                <div class="trait-item">
+                    <div class="trait-number">07</div>
+                    <h4 class="trait-title">Аналітичність</h4>
+                    <p class="trait-desc">Бачить системи, знаходить вразливості, прораховує наслідки.</p>
+                </div>
+                <div class="trait-item">
+                    <div class="trait-number">08</div>
+                    <h4 class="trait-title">Незалежність від визнання</h4>
+                    <p class="trait-desc">Не потребує аплодисментів. Це робить його стійким до лестощів і маніпуляцій через его.</p>
+                </div>
+                <div class="trait-item">
+                    <div class="trait-number">09</div>
+                    <h4 class="trait-title">Здатність до співпраці</h4>
+                    <p class="trait-desc">На відміну від чистого шизоїда, він може працювати в команді, йти на компроміси, враховувати інтереси інших.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Weaknesses -->
+        <section id="weaknesses" class="section">
+            <div class="section-header">
+                <span class="section-number">05</span>
+                <h2 class="section-title">Слабкі сторони</h2>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="trait-grid">
+                <div class="trait-item">
+                    <div class="trait-number">01</div>
+                    <h4 class="trait-title">Емоційна відстороненість</h4>
+                    <p class="trait-desc">Не відчуває глибокого зв'язку з людьми, місією, країною. Це робить його вразливим до цинізму: "Все одно все безглуздо".</p>
+                </div>
+                <div class="trait-item">
+                    <div class="trait-number">02</div>
+                    <h4 class="trait-title">Відсутність візії</h4>
+                    <p class="trait-desc">Він бачить систему, але не бачить "велику картину". Він тактик, не стратег. Він може оптимізувати існуюче, але не створювати принципово нове.</p>
+                </div>
+                <div class="trait-item">
+                    <div class="trait-number">03</div>
+                    <h4 class="trait-title">Ризик параної</h4>
+                    <p class="trait-desc">Базова недовіра до людей може посилюватися з часом. Чим більше влади — тим більше підстав для підозр.</p>
+                </div>
+                <div class="trait-item">
+                    <div class="trait-number">04</div>
+                    <h4 class="trait-title">Труднощі зі щирими стосунками</h4>
+                    <p class="trait-desc">Він не має справжніх союзників у емоційному сенсі — тільки функціональних партнерів. Це робить його самотнім на вершині.</p>
+                </div>
+                <div class="trait-item">
+                    <div class="trait-number">05</div>
+                    <h4 class="trait-title">Ригідність</h4>
+                    <p class="trait-desc">Нездатність адаптуватися до радикально нових ситуацій. Він покладається на перевірені методи, навіть коли вони вже не працюють.</p>
+                </div>
+                <div class="trait-item">
+                    <div class="trait-number">06</div>
+                    <h4 class="trait-title">Відсутність внутрішньої мотивації</h4>
+                    <p class="trait-desc">Коли він досягне "вершини" — що далі? Шизоїди часто впадають у депресію після досягнення цілей.</p>
+                </div>
+                <div class="trait-item">
+                    <div class="trait-number">07</div>
+                    <h4 class="trait-title">Неможливість натхнути</h4>
+                    <p class="trait-desc">Він може контролювати, організовувати, примушувати — але не може надихати. Це обмежує його лідерський потенціал.</p>
+                </div>
+                <div class="trait-item">
+                    <div class="trait-number">08</div>
+                    <h4 class="trait-title">Проблема близьких</h4>
+                    <p class="trait-desc">Середня доброзичливість робить його вразливим до близьких людей. Сімейні зв'язки — його слабке місце.</p>
+                </div>
+                <div class="trait-item">
+                    <div class="trait-number">09</div>
+                    <h4 class="trait-title">Накопичення внутрішньої напруги</h4>
+                    <p class="trait-desc">Без емоційного виходу він накопичує стрес, який може проявитися соматично або в раптових "зривах".</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Recommendations -->
+        <section id="recommendations" class="section">
+            <div class="section-header">
+                <span class="section-number">06</span>
+                <h2 class="section-title">Рекомендації для відновлення психологічного здоров'я</h2>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="rec-card">
+                <div class="rec-number">01</div>
+                <h4 class="rec-title">Визнати свою природу</h4>
+                <p>Шизоїдність — це не хвороба, а тип організації особистості. Перший крок — перестати вдавати "нормального".</p>
+                <p><strong>Конкретні кроки:</strong></p>
+                <ul>
+                    <li>Дозволити собі усвідомлений час на самотність (не вимушену ізоляцію, а обраний спокій)</li>
+                    <li>Прийняти, що він не відчуває того, що "треба" відчувати — і це нормально для нього</li>
+                    <li>Перестати компенсувати внутрішню порожнечу зовнішніми досягненнями</li>
+                </ul>
+            </div>
+
+            <div class="rec-card">
+                <div class="rec-number">02</div>
+                <h4 class="rec-title">Знайти "безпечний" об'єкт прив'язаності</h4>
+                <p>Шизоїди рідко мають близькі стосунки, але можуть мати <strong>обмежені, контрольовані зв'язки</strong>.</p>
+                <p><strong>Можливі варіанти:</strong></p>
+                <ul>
+                    <li>Тварини (менш загрозливі, ніж люди, бо не оцінюють і не зраджують)</li>
+                    <li>Мистецтво (його кінопродюсування може бути таким виходом — це творчість на відстані)</li>
+                    <li>Природа (час у лісі, біля води — без людей)</li>
+                    <li>Один довірений терапевт або коуч (регулярний, передбачуваний, непублічний)</li>
+                </ul>
+            </div>
+
+            <div class="rec-card">
+                <div class="rec-number">03</div>
+                <h4 class="rec-title">Тілесні практики</h4>
+                <p>Шизоїди "живуть у голові", відриваючись від тіла. Це небезпечно для здоров'я.</p>
+                <p><strong>Рекомендовані практики:</strong></p>
+                <ul>
+                    <li>Регулярний спорт (краще не конкурентний — плавання, біг, велосипед)</li>
+                    <li>Масаж (безпечний тілесний контакт без емоційних вимог)</li>
+                    <li>Йога або цигун (з'єднання з тілом через дихання та рух)</li>
+                    <li>Сауна, баня (тілесний досвід без соціального навантаження)</li>
+                </ul>
+            </div>
+
+            <div class="rec-card">
+                <div class="rec-number">04</div>
+                <h4 class="rec-title">Психотерапія</h4>
+                <p><strong>Ідеальний формат:</strong> довгострокова психоаналітична або екзистенційна терапія з досвідченим терапевтом.</p>
+                <p><strong>Вимоги до терапевта:</strong></p>
+                <ul>
+                    <li>Не буде його оцінювати</li>
+                    <li>Витримає його холодність та мовчання</li>
+                    <li>Повільно побудує довіру (це може зайняти роки)</li>
+                    <li>Не буде намагатися його "розкрити" або "вилікувати"</li>
+                </ul>
+                <p><strong>Мета терапії:</strong> Не "вилікувати" шизоїдність, а допомогти усвідомити свої справжні потреби, знайти способи справжнього задоволення (не через владу), прийняти свою вразливість, побудувати хоча б один справжній зв'язок.</p>
+            </div>
+
+            <div class="rec-card">
+                <div class="rec-number">05</div>
+                <h4 class="rec-title">Знайти "навіщо"</h4>
+                <p>Його профіль не має місії. Помаранчевий рівень + Тип 5 = накопичення заради накопичення.</p>
+                <p><strong>Питання для рефлексії:</strong></p>
+                <ul>
+                    <li>Чого я насправді хочу? (Не "що я можу отримати", а "що мене справді порадує")</li>
+                    <li>Що залишиться після мене?</li>
+                    <li>Чи є щось, що має значення за межами контролю?</li>
+                </ul>
+                <p><strong>Можливий напрямок:</strong> Повернутися до кіно як до справжньої пристрасті. Не як до бізнесу, а як до творчості. Це може стати мостом до автентичності.</p>
+            </div>
+
+            <div class="rec-card">
+                <div class="rec-number">06</div>
+                <h4 class="rec-title">Обмежити владу (парадоксальна рекомендація)</h4>
+                <p>Необмежена влада для шизоїда — це отрута. Вона підтверджує його переконання, що люди — лише інструменти.</p>
+                <p><strong>Що йому потрібно:</strong></p>
+                <ul>
+                    <li>Люди, які можуть сказати "ні" (і яких він за це поважає)</li>
+                    <li>Системи зворотного зв'язку, які він не може обійти</li>
+                    <li>Обмеження, які не залежать від його волі</li>
+                    <li>Щось, що нагадує йому про межі</li>
+                </ul>
+            </div>
+
+            <div class="rec-card">
+                <div class="rec-number">07</div>
+                <h4 class="rec-title">Регулярна "детоксикація" від влади</h4>
+                <p><strong>Практичні кроки:</strong></p>
+                <ul>
+                    <li>Щотижня мінімум один день без робочих комунікацій</li>
+                    <li>Раз на рік — тиждень повної ізоляції (не робочої, а відновлювальної)</li>
+                    <li>Хобі, де він не головний (не продюсер, а учень)</li>
+                    <li>Фізична праця руками (садівництво, ремесло)</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Team -->
+        <section id="team" class="section">
+            <div class="section-header">
+                <span class="section-number">07</span>
+                <h2 class="section-title">Команда: хто повинен його оточувати</h2>
+                <div class="section-line"></div>
+            </div>
+
+            <h3>Потрібні люди</h3>
+
+            <div class="team-card">
+                <div class="team-role">Роль 1</div>
+                <h4 class="team-title">"Совість" — людина з високою доброзичливістю та внутрішньою референцією</h4>
+                <p><strong>Функція:</strong> Нагадувати про людський вимір рішень.</p>
+                <p><strong>Характеристики:</strong> Не підлабузник, а щирий критик. Здатний сказати неприємну правду. ENFJ або INFJ за MBTI. Висока емпатія, але сильний характер.</p>
+                <p><strong>Чому важливо:</strong> Шизоїд може забути, що рішення впливають на реальних людей. Йому потрібен хтось, хто це нагадує.</p>
+            </div>
+
+            <div class="team-card">
+                <div class="team-role">Роль 2</div>
+                <h4 class="team-title">"Візіонер" — людина з високою відкритістю до досвіду</h4>
+                <p><strong>Функція:</strong> Бачити довгострокові наслідки та альтернативні сценарії.</p>
+                <p><strong>Характеристики:</strong> ENTP або INTJ за MBTI. Висока креативність. Здатність мислити за межами існуючих рамок. Не боїться пропонувати радикальні ідеї.</p>
+                <p><strong>Чому важливо:</strong> Низька відкритість Єрмака обмежує його бачення. Йому потрібен хтось, хто бачить те, чого він не бачить.</p>
+            </div>
+
+            <div class="team-card">
+                <div class="team-role">Роль 3</div>
+                <h4 class="team-title">"Якір" — людина, яка не залежить від нього</h4>
+                <p><strong>Функція:</strong> Говорити правду без страху втратити позицію.</p>
+                <p><strong>Характеристики:</strong> Не кар'єрист. Фінансово та статусно незалежний. Можливо, старший за віком. Хтось, кого він поважає без страху.</p>
+                <p><strong>Чому важливо:</strong> Влада корумпує інформаційне поле. Йому потрібен хтось, хто не має мотивації брехати.</p>
+            </div>
+
+            <div class="team-card">
+                <div class="team-role">Роль 4</div>
+                <h4 class="team-title">"Художник" — людина, яка нагадує про красу</h4>
+                <p><strong>Функція:</strong> Підтримувати зв'язок із нераціональним виміром життя.</p>
+                <p><strong>Характеристики:</strong> Творча особистість. Робить щось "не практичне". Не залежить від політики. Можливо, режисер чи художник із його кінопроектів.</p>
+                <p><strong>Чому важливо:</strong> Шизоїд може повністю піти в раціональне. Мистецтво — міст до емоцій.</p>
+            </div>
+
+            <div class="team-card">
+                <div class="team-role">Роль 5</div>
+                <h4 class="team-title">Професійний коуч або психотерапевт</h4>
+                <p><strong>Функція:</strong> Регулярна рефлексія та емоційна "гігієна".</p>
+                <p><strong>Характеристики:</strong> Незалежний від системи. Конфіденційний. Досвідчений у роботі з владними структурами. Не "придворний психолог".</p>
+            </div>
+
+            <h3>Люди, яких НЕ повинно бути в команді</h3>
+
+            <div class="danger-card">
+                <h4 class="danger-title">1. Підлабузники та угодовці</h4>
+                <p class="danger-text">Підтверджують його картину світу, де люди — інструменти. Ізолюють від реальності. Створюють "бульбашку" хибної впевненості.</p>
+            </div>
+
+            <div class="danger-card">
+                <h4 class="danger-title">2. Інші шизоїди</h4>
+                <p class="danger-text">Створять "холодну зону" без емоційної корекції. Посилять взаємну відстороненість. Жодної противаги його природним тенденціям.</p>
+            </div>
+
+            <div class="danger-card">
+                <h4 class="danger-title">3. Чисті опортуністи</h4>
+                <p class="danger-text">Зраджують при першій нагоді. Підривають і без того низьку довіру. Посилюють параноїдальні тенденції.</p>
+            </div>
+
+            <div class="danger-card">
+                <h4 class="danger-title">4. Надмірно емоційні люди</h4>
+                <p class="danger-text">Він їх не розуміє і використовує. Вони стають "корисними ідіотами". Посилюють його переконання, що емоції = слабкість.</p>
+            </div>
+
+            <div class="danger-card">
+                <h4 class="danger-title">5. Родичі в бізнесі</h4>
+                <p class="danger-text">Плутають сімейну лояльність із професійною компетентністю. Створюють конфлікт інтересів. Стають слабким місцем для атак.</p>
+            </div>
+
+            <div class="danger-card">
+                <h4 class="danger-title">6. "Дзеркала" — люди, які тільки погоджуються</h4>
+                <p class="danger-text">Не дають нової інформації. Підтверджують існуючі упередження. Створюють ілюзію правоти.</p>
+            </div>
+        </section>
+
+        <!-- Prognosis -->
+        <section class="section">
+            <div class="section-header">
+                <span class="section-number">08</span>
+                <h2 class="section-title">Прогноз без змін</h2>
+                <div class="section-line"></div>
+            </div>
+
+            <p>Якщо не зробити свідомих кроків до психологічного здоров'я, імовірні три сценарії:</p>
+
+            <div class="scenario-card">
+                <h4 class="scenario-title">Сценарій 1: Вигорання / Депресія</h4>
+                <p class="scenario-label">Механізм</p>
+                <p>Коли накопичення влади перестане давати задоволення (а це неминуче), залишиться порожнеча, яку нема чим заповнити.</p>
+                <p class="scenario-label">Ознаки</p>
+                <p style="margin-bottom: 0;">Зростаюча апатія, втрата інтересу, соматичні симптоми.</p>
+            </div>
+
+            <div class="scenario-card">
+                <h4 class="scenario-title">Сценарій 2: Параноїдальна ізоляція</h4>
+                <p class="scenario-label">Механізм</p>
+                <p>"Від людей" + влада = все більше підстав для недовіри. Коло довірених скорочується до нуля.</p>
+                <p class="scenario-label">Ознаки</p>
+                <p style="margin-bottom: 0;">Все менше людей мають доступ, все більше перевірок, підозра до всіх.</p>
+            </div>
+
+            <div class="scenario-card">
+                <h4 class="scenario-title">Сценарій 3: Соматизація</h4>
+                <p class="scenario-label">Механізм</p>
+                <p>Тіло "платить" за те, що психіка ігнорує. Накопичений стрес виходить через фізичні симптоми.</p>
+                <p class="scenario-label">Ознаки</p>
+                <p style="margin-bottom: 0;">Серцево-судинні проблеми, проблеми зі шлунком, хронічна втома.</p>
+            </div>
+        </section>
+
+        <!-- Summary -->
+        <section class="section">
+            <div class="section-header">
+                <span class="section-number">09</span>
+                <h2 class="section-title">Підсумок</h2>
+                <div class="section-line"></div>
+            </div>
+
+            <p>Андрій Єрмак — це <strong>рідкісний приклад шизоїдної особистості, яка знайшла ідеальну нішу для реалізації свого потенціалу</strong>. Він не порушив свою природу — він її монетизував.</p>
+
+            <p>Висока сумлінність робить його надійним партнером. Середня доброзичливість — не монстром. Але шизоїдне ядро залишається: він серед людей, але не з ними.</p>
+
+            <div class="conclusion-box">
+                <div class="conclusion-label">Ключовий висновок</div>
+                <p class="conclusion-text"><strong>Його сила — це його слабкість.</strong> Та сама відстороненість, яка дозволяє йому приймати холоднокровні рішення, позбавляє його справжнього зв'язку з життям.</p>
+                <p class="conclusion-text"><strong>Головне питання для нього:</strong> Чи зможе він знайти щось, що має значення за межами контролю? Чи є в нього "навіщо" крім "як"?</p>
+                <p class="conclusion-text">Без відповіді на це питання він залишиться архітектором палацу, який живе в підвалі.</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-line"></div>
+        <p class="footer-text">
+            Аналіз підготовлено за системою ЛІТІ (Lean-Ice Type Indicator)<br>
+            Листопад 2025
+        </p>
+    </footer>
+
+    <script>
+        // Navigation scroll
+        const nav = document.querySelector('.nav');
+        window.addEventListener('scroll', () => {
+            nav.classList.toggle('scrolled', window.scrollY > 80);
+        });
+
+        // Section reveal
+        const sections = document.querySelectorAll('.section');
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        sections.forEach(section => revealObserver.observe(section));
+
+        // Smooth scroll
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', (e) => {
+                e.preventDefault();
+                const target = document.querySelector(link.getAttribute('href'));
+                if (target) target.scrollIntoView({ behavior: 'smooth' });
+            });
+        });
+    </script>
+</body>
+</html>
